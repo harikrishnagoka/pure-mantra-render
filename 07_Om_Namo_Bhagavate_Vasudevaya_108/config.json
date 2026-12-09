@@ -1,0 +1,20 @@
+{
+  "take_files": ["audio/vag_take2.wav", "audio/vag_take4.wav", "audio/vag_take6.wav", "audio/vag_take1.wav"],
+  "count": 108,
+  "takes": 4,
+  "gap_sec": 1.0,
+  "bed_db": -12,
+  "mantra_dev": "ॐ नमो भगवते वासुदेवाय",
+  "mantra_te": "ఓం నమో భగవతే వాసుదేవాయ",
+  "mantra_tr": "Om Namo Bhagavate Vasudevaya",
+  "meaning": "I bow to Lord Vasudeva, the Supreme Lord who dwells in all beings",
+  "badge": "VISHNU MANTRA • 108 TIMES",
+  "images_dir": "images",
+  "images": ["vishnu_06.jpg", "vishnu_02.jpg", "vishnu_01.jpg", "vishnu_04.jpg", "vishnu_05.jpg", "vishnu_03.jpg"],
+  "fonts_dir": "../mantra108/fonts",
+  "playlist": "Mantra 108 Times | Japa with Counter",
+  "out_name": "Om_Namo_Bhagavate_Vasudevaya_108_Times",
+  "outro_title": "Om Namo Narayanaya",
+  "short_hook": "Chant with me",
+  "short_image": "vishnu_06.jpg"
+}
