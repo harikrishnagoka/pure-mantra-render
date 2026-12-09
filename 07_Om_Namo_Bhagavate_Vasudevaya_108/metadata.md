@@ -31,15 +31,15 @@ Om Namo Bhagavate Vasudevaya
 
 ⏱️ CHAPTERS
 0:00 Om Namo Bhagavate Vasudevaya, begin
-1:51 27 chants (bell)
-3:34 54 chants (bell)
-5:18 81 chants (bell)
-7:02 108 chants complete
+3:58 27 chants (bell)
+7:49 54 chants (bell)
+11:39 81 chants (bell)
+15:30 108 chants complete
 
 ▶ More 108-times mantras: {PLAYLIST_URL}
 🔔 Subscribe to Pure Mantra for a new mantra every day.
 
-Chant voice: AI-generated (Vagdhenu Sanskrit chant model). Drone and bells: synthesized. Visuals: AI-generated art.
+Chant voice and music: AI-generated with Google Flow Music. Visuals: AI-generated art.
 
 #OmNamoBhagavateVasudevaya #VishnuMantra #108Times #Vasudevaya #Narayana #Ekadashi #ॐनमोभगवतेवासुदेवाय
 ```
@@ -61,6 +61,6 @@ Chant Om Namo Bhagavate Vasudevaya with me 🙏 Full 108 with counter #shorts
 
 **Settings:**
 - Category: Music
-- Altered or synthetic content: Yes (AI voice)
+- Altered or synthetic content: Yes (AI voice and music)
 - Made for kids: No
 - Playlist: "Mantra 108 Times | Japa with Counter"
