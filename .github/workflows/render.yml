@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 355            # GitHub-hosted job limit is 6 h
     env:
-      MANTRA_WORK_ROOT: ${{ runner.temp }}/work
+      MANTRA_WORK_ROOT: /home/runner/work_pm
       MANTRA_ENCODER: cpu
       PYTHONIOENCODING: utf-8
       VIDEO: ${{ inputs.video }}
