@@ -1,0 +1,47 @@
+{
+  "vocal_stem": "audio/a4fff598-ebe5-4dea-a98d-70d315845109.m4a",
+  "bed_stems": [
+    "audio/b65cf315-fb41-4275-b2ea-2e183f8609e7.m4a",
+    "audio/8ef6106a-51de-48e1-b10e-363553081c81.m4a"
+  ],
+  "flow_full_mix": "audio/a1bdb89f-92f2-40fc-b67f-2df247e6eb60.m4a",
+  "line_sec": 6.3,
+  "manual_takes": [
+    [
+      31.67,
+      37.08
+    ],
+    [
+      50.66,
+      56.02
+    ],
+    [
+      56.91,
+      62.52
+    ],
+    [
+      63.3,
+      69.69
+    ]
+  ],
+  "count": 108,
+  "takes": 4,
+  "gap_sec": 0.7,
+  "bed_db": -9,
+  "mantra_dev": "ॐ नमः शिवाय",
+  "mantra_te": "ఓం నమః శివాయ",
+  "mantra_tr": "Om Namah Shivaya",
+  "meaning": "I bow to Shiva, the auspicious one, the inner Self of all",
+  "badge": "OM NAMAH SHIVAYA • 108 TIMES",
+  "images_dir": "images",
+  "images": [
+    "mrityunjay_01.jpg",
+    "mrityunjay_05.jpg",
+    "mrityunjay_02.jpg",
+    "mrityunjay_03.jpg",
+    "mrityunjay_08.jpg"
+  ],
+  "fonts_dir": "../mantra108/fonts",
+  "playlist": "Mantra 108 Times | Japa with Counter",
+  "out_name": "Om_Namah_Shivaya_108_Times"
+}

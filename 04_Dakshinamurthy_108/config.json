@@ -1,0 +1,50 @@
+{
+  "vocal_stem": "audio/ec0b6cb5-276d-4a7b-86a5-12aa17466ddf.m4a",
+  "bed_stems": [
+    "audio/169837f8-3765-4c14-a6d1-45219149d238.m4a"
+  ],
+  "flow_full_mix": "audio/54aaa9b2-db20-4d86-92bb-2b16850df5e0.m4a",
+  "line_sec": 7.5,
+  "manual_takes": [
+    [
+      16.11,
+      23.61
+    ],
+    [
+      32.12,
+      39.54
+    ],
+    [
+      64.11,
+      71.61
+    ],
+    [
+      96.12,
+      103.53
+    ]
+  ],
+  "count": 108,
+  "takes": 4,
+  "gap_sec": 0.5,
+  "bed_db": -9,
+  "mantra_dev": "ॐ नमो भगवते दक्षिणामूर्तये",
+  "mantra_te": "ఓం నమో భగవతే దక్షిణామూర్తయే",
+  "mantra_tr": "Om Namo Bhagavate Dakshinamurtaye",
+  "meaning": "Salutations to Lord Dakshinamurthy, Shiva as the supreme Guru of all knowledge",
+  "badge": "DAKSHINAMURTHY MANTRA • 108 TIMES",
+  "images_dir": "images",
+  "images": [
+    "dm_01.jpg",
+    "dm_02.jpg",
+    "dm_03.jpg",
+    "dm_04.jpg",
+    "dm_05.jpg",
+    "dm_06.jpg"
+  ],
+  "fonts_dir": "../mantra108/fonts",
+  "playlist": "Mantra 108 Times | Japa with Counter",
+  "out_name": "Om_Namo_Bhagavate_Dakshinamurtaye_108_Times",
+  "outro_title": "Guru Dakshinamurthy",
+  "short_hook": "Chant with me",
+  "short_image": "dm_02.jpg"
+}

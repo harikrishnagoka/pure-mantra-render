@@ -1,0 +1,49 @@
+{
+  "vocal_stem": "audio/e11c3350-724b-4a21-af91-d0a0c958bf81.m4a",
+  "bed_stems": [
+    "audio/21a27d2f-e177-4ba0-a166-8444f532fb9e.m4a",
+    "audio/f3c1b32a-915d-4af1-acec-f8024b4dd47e.m4a"
+  ],
+  "flow_full_mix": "audio/075dad3c-233b-44ff-b95f-3a2c29866792.m4a",
+  "line_sec": 7.0,
+  "count": 108,
+  "takes": 4,
+  "gap_sec": 0.7,
+  "bed_db": -9,
+  "mantra_dev": "ॐ गं गणपतये नमः",
+  "mantra_te": "ఓం గం గణపతయే నమః",
+  "mantra_tr": "Om Gam Ganapataye Namah",
+  "meaning": "Salutations to Ganesha, remover of obstacles, lord of new beginnings",
+  "badge": "OM GAM GANAPATAYE NAMAH • 108 TIMES",
+  "images_dir": "images",
+  "images": [
+    "ganesh_01.jpg",
+    "ganesh_03.jpg",
+    "ganesh_05.jpg",
+    "ganesh_02.jpg",
+    "ganesh_07.jpg"
+  ],
+  "fonts_dir": "../mantra108/fonts",
+  "playlist": "Mantra 108 Times | Japa with Counter",
+  "out_name": "Om_Gam_Ganapataye_Namah_108_Times",
+  "outro_title": "Ganapati Bappa Morya",
+  "short_hook": "Chant with me",
+  "manual_takes": [
+    [
+      75.98,
+      82.73
+    ],
+    [
+      96.02,
+      102.92
+    ],
+    [
+      103.99,
+      111.08
+    ],
+    [
+      127.99,
+      134.99
+    ]
+  ]
+}

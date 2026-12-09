@@ -1,0 +1,8 @@
+*/work/
+*/renders/*.mp4
+*/renders/preview_frame.jpg
+*/renders/youtube_*.txt
+__pycache__/
+*.json.token
+.puremantra_youtube_token.json
+.ayurcity_client_secret.json
