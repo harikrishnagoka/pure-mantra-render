@@ -1,5 +1,7 @@
 """Mantra 108 Factory - vertical Short (1080x1920) from the first K counts of the full mix.
-Run: python make_short.py <video_dir> [K=6]  -> renders/<out_name>_short.mp4"""
+Run: python make_short.py <video_dir> [K=6]  -> renders/<out_name>_short.mp4
+The Short opens on this video's own story line ("short_story" in config.json, e.g. "The Devi who rides into battle
+on a horse"), not a generic "Chant with me", so each Short reads as its own video even with the sound off."""
 import json, subprocess, sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
@@ -30,8 +32,10 @@ def frame(k, card=False):
         g.putpixel((0, y), int(max(max(0, (y - 1150) / 770), max(0, (420 - y) / 420)) * 210))
     im.paste((10, 4, 0, 255), (0, 0), g.resize((W, H)))
     d = ImageDraw.Draw(im)
-    ct(d, 120, cfg.get("short_hook", "Chant with me 🙏").replace("🙏", "").strip(), F("Montserrat-Bold.ttf", 66), CREAM, 5)
-    ct(d, 210, cfg["mantra_tr"].upper(), F("Cinzel.ttf", 64), GOLD, 4)
+    hook = cfg.get("short_story") or cfg.get("short_hook", "Chant with me")
+    hl = [l for l in hook.replace("🙏", "").strip().split("|")]          # "|" splits a long story line in two
+    for j, t in enumerate(hl[:2]): ct(d, 110 + 82 * j, t.strip(), F("Montserrat-Bold.ttf", 62), CREAM, 5)
+    ct(d, 110 + 82 * min(2, len(hl)) + 12, cfg["mantra_tr"].upper(), F("Cinzel.ttf", 56), GOLD, 4)
     if card:
         ct(d, 1250, "Full 108 chants", F("Montserrat-Bold.ttf", 84), GOLD, 5)
         ct(d, 1360, "with counter on the channel", F("Montserrat-SemiBold.ttf", 52), CREAM, 4)

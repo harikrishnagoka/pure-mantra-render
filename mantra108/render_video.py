@@ -1,6 +1,11 @@
 """Mantra 108 Factory - video stage. Needs work/mix.wav + work/timeline.json from make_audio.py.
 Output: <video_dir>/renders/<out_name>.mp4
-Run: python render_video.py <video_dir>"""
+Run: python render_video.py <video_dir> [preview]
+
+Each video must have its own meaning, story and pictures (YouTube's repetitive-content rule): config.json needs
+"story" (4-6 panels: what the words mean, the deity's story, why people chant it) and its own images. The story
+panels take turns on the left side through the 108, one per section. check_unique.py runs first and stops the
+render if the story is missing or a picture/text is copied from another video (override: --allow-repeat)."""
 import json, math, subprocess, sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -12,6 +17,9 @@ WORK, OUT = work_dir(VD, cfg), VD / "renders"
 OV = WORK / "overlays"; OV.mkdir(parents=True, exist_ok=True); OUT.mkdir(exist_ok=True)
 tl = json.loads((WORK / "timeline.json").read_text())
 TOTAL, starts = tl["total"], tl["starts"]
+if not (len(sys.argv) > 2 and sys.argv[2] == "preview") and "--allow-repeat" not in sys.argv:
+    if subprocess.run([sys.executable, str(Path(__file__).resolve().parent / "check_unique.py"), str(VD)]).returncode:
+        sys.exit("stopped: fix the uniqueness problems above (or pass --allow-repeat)")
 N = len(starts)
 W, H, FPS = 1920, 1080, 30
 FD = (VD / cfg["fonts_dir"])
@@ -54,6 +62,31 @@ def lyrics(d):
     ctext(d, 900, cfg["mantra_tr"].upper(), f_tr, CREAM)
     ctext(d, 966, cfg["meaning"], f_mean, (230, 210, 175), 2)
 
+STORY = cfg.get("story", [])            # [{"head": "...", "text": "..."}], one panel per section of the 108
+f_shead = F("Montserrat-Bold.ttf", 34); f_stext = F("Montserrat-SemiBold.ttf", 30)
+
+def wrap(d, txt, f, width):
+    lines, cur = [], ""
+    for w in txt.split():
+        t = (cur + " " + w).strip()
+        if d.textlength(t, font=f) <= width or not cur: cur = t
+        else: lines.append(cur); cur = w
+    return lines + ([cur] if cur else [])
+
+def story_panel(im, k):
+    """Story panel for count k: panels take turns, each covering an equal share of the chants."""
+    if not STORY or not k: return
+    s = STORY[min(len(STORY) - 1, (k - 1) * len(STORY) // N)]
+    d = ImageDraw.Draw(im); x, y, w = 56, 140, 700
+    head = wrap(d, s["head"].upper(), f_shead, w - 56); body = wrap(d, s["text"], f_stext, w - 56)[:7]
+    h = 40 + 46 * len(head) + 42 * len(body) + 24
+    box = Image.new("RGBA", im.size, (0, 0, 0, 0)); bd = ImageDraw.Draw(box)
+    bd.rounded_rectangle([x, y, x + w, y + h], 22, fill=(15, 6, 0, 175), outline=GOLD + (200,), width=2)
+    im.alpha_composite(box); d = ImageDraw.Draw(im); yy = y + 24
+    for t in head: d.text((x + 28, yy), t, font=f_shead, fill=GOLD); yy += 46
+    yy += 6
+    for t in body: d.text((x + 28, yy), t, font=f_stext, fill=CREAM); yy += 42
+
 def counter(d, k):
     cx, cy, r = W - 200, 210, 130
     d.ellipse([cx - r - 14, cy - r - 14, cx + r + 14, cy + r + 14], fill=(15, 6, 0, 170))
@@ -67,18 +100,23 @@ def counter(d, k):
     t = f"of {N}"
     d.text((cx - d.textlength(t, font=f_of) / 2, cy + 40), t, font=f_of, fill=GOLD)
 
+def fit_title(d, s, size=84):   # long mantras shrink so the intro/outro title stays inside the frame
+    while size > 44 and d.textlength(s, font=F("Cinzel.ttf", size)) > W - 120: size -= 4
+    return F("Cinzel.ttf", size)
+
 entries = []
 # intro
 im, d = base()
-ctext(d, 300, cfg["mantra_tr"], f_title, GOLD, 5)
+ctext(d, 300, cfg["mantra_tr"], fit_title(d, cfg["mantra_tr"]), GOLD, 5)
 ctext(d, 410, f"{N} TIMES  •  CHANT ALONG", f_sub, CREAM)
 lyrics(d); counter(d, 0)
 p = OV / "intro.png"; im.save(p); entries.append((p, 0.0))
 for k in range(1, N + 1):
-    im, d = base(); lyrics(d); counter(d, k)
+    im, d = base(); lyrics(d); counter(d, k); story_panel(im, k)
     p = OV / f"c{k:03d}.png"; im.save(p); entries.append((p, max(0.0, starts[k - 1] - 0.25)))
 im, d = base()
-ctext(d, 300, cfg.get("outro_title", "Har Har Mahadev"), f_title, GOLD, 5)
+ot = cfg.get("outro_title", "Har Har Mahadev")
+ctext(d, 300, ot, fit_title(d, ot), GOLD, 5)
 ctext(d, 410, f"{N} chants complete  •  Subscribe to Pure Mantra", f_sub, CREAM)
 lyrics(d); counter(d, N)
 p = OV / "outro.png"; im.save(p)
