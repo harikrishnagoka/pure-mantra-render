@@ -107,6 +107,8 @@ else:
         idx = np.linspace(0, len(bands) - 1, 48).astype(int)
         f = bands[idx].ravel(); f -= f.mean(); f /= (f.std() + 1e-9)
         return f
+    if cfg.get("manual_takes") and len(lines) < 2:   # auto-scoring needs 2+ candidates; manual takes win anyway
+        lines = [tuple(x) for x in cfg["manual_takes"]]
     F = np.array([feat(s, e) for s, e in lines])
     C = F @ F.T / F.shape[1]
     cent = (C.sum(1) - 1) / (len(lines) - 1)
