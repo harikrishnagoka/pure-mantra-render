@@ -9,6 +9,7 @@ from PIL import Image, ImageDraw, ImageFont
 VD = Path(sys.argv[1]).resolve(); K = int(sys.argv[2]) if len(sys.argv) > 2 else 6
 cfg = json.loads((VD / "config.json").read_text(encoding="utf-8"))
 sys.path.insert(0, str(Path(__file__).resolve().parent)); from platform_utils import work_dir, telugu_font, venc
+NC = cfg.get("count", 108)   # 1008 videos: the Short points to the full 1008
 WORK, OUT = work_dir(VD, cfg), VD / "renders"; OV = WORK / "short_ov"; OV.mkdir(exist_ok=True)
 tl = json.loads((WORK / "timeline.json").read_text()); st = tl["starts"]
 line = st[1] - st[0]
@@ -37,21 +38,21 @@ def frame(k, card=False):
     for j, t in enumerate(hl[:2]): ct(d, 110 + 82 * j, t.strip(), F("Montserrat-Bold.ttf", 62), CREAM, 5)
     ct(d, 110 + 82 * min(2, len(hl)) + 12, cfg["mantra_tr"].upper(), F("Cinzel.ttf", 56), GOLD, 4)
     if card:
-        ct(d, 1250, "Full 108 chants", F("Montserrat-Bold.ttf", 84), GOLD, 5)
+        ct(d, 1250, f"Full {NC} chants", F("Montserrat-Bold.ttf", 84), GOLD, 5)
         ct(d, 1360, "with counter on the channel", F("Montserrat-SemiBold.ttf", 52), CREAM, 4)
         ct(d, 1460, "▶  Watch on Pure Mantra", F("Montserrat-Bold.ttf", 56), SAFF, 4)
     else:
         cx, cy, r = W // 2, 1290, 120
         d.ellipse([cx - r - 14, cy - r - 14, cx + r + 14, cy + r + 14], fill=(15, 6, 0, 170))
         d.arc([cx - r, cy - r, cx + r, cy + r], 0, 360, fill=(255, 255, 255, 60), width=13)
-        if k: d.arc([cx - r, cy - r, cx + r, cy + r], -90, -90 + 360 * k / 108, fill=SAFF + (255,), width=13)
+        if k: d.arc([cx - r, cy - r, cx + r, cy + r], -90, -90 + 360 * k / NC, fill=SAFF + (255,), width=13)
         fn = F("Montserrat-Bold.ttf", 110); s = str(k)
         d.text((cx - d.textlength(s, font=fn) / 2, cy - 84), s, font=fn, fill=CREAM)
-        fo = F("Montserrat-SemiBold.ttf", 28); d.text((cx - d.textlength("of 108", font=fo) / 2, cy + 36), "of 108", font=fo, fill=GOLD)
+        fo = F("Montserrat-SemiBold.ttf", 28); d.text((cx - d.textlength(f"of {NC}", font=fo) / 2, cy + 36), f"of {NC}", font=fo, fill=GOLD)
         ct(d, 1460, cfg["mantra_dev"], F("DevanagariBold.ttf", 104), GOLD, 5)
         ct(d, 1610, cfg["mantra_te"], F("", 60, TE), (255, 228, 170))
         ct(d, 1710, cfg["meaning"], F("Montserrat-SemiBold.ttf", 30), (230, 210, 175), 2)
-        ct(d, 1800, "Full 108 with counter  ▶  Pure Mantra", F("Montserrat-Bold.ttf", 38), SAFF, 3)
+        ct(d, 1800, f"Full {NC} with counter  ▶  Pure Mantra", F("Montserrat-Bold.ttf", 38), SAFF, 3)
     return im
 
 ents = []

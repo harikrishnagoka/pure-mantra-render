@@ -24,7 +24,7 @@
       145.3
     ]
   ],
-  "count": 108,
+  "count": 1008,
   "takes": 4,
   "gap_sec": 0.5,
   "bed_db": -9,
@@ -32,7 +32,7 @@
   "mantra_te": "ఓం అశ్వినీకుమారాభ్యాం నమః",
   "mantra_tr": "Om Ashwini Kumarabhyam Namah",
   "meaning": "Salutations to the twin Ashwini Kumaras, physicians of the gods: for health, healing and long life",
-  "badge": "ASHWINI KUMARA MANTRA • 108 TIMES",
+  "badge": "ASHWINI KUMARA MANTRA • 1008 TIMES",
   "images_dir": "images",
   "images": [
     "ashwini_twins_lotus.jpg",
@@ -44,7 +44,7 @@
   ],
   "fonts_dir": "../mantra108/fonts",
   "playlist": "Mantra 108 Times | Japa with Counter",
-  "out_name": "Om_Ashwini_Kumarabhyam_Namah_108_Times",
+  "out_name": "Om_Ashwini_Kumarabhyam_Namah_1008_Times",
   "outro_title": "Arogyam Dehi",
   "short_hook": "Chant with me",
   "short_image": "ashwini_twins_lotus.jpg",
@@ -88,5 +88,6 @@
     "HEALING",
     "RECOVERY",
     "LONG LIFE"
-  ]
+  ],
+  "work_dir": "C:/PM_work/05_Ashwini_Kumara_1008"
 }
