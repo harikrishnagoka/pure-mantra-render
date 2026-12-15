@@ -1,0 +1,81 @@
+{
+  "vocal_stem": "../09_Guru_Brihaspati_108/audio/0d3ac66f-4f0b-4b6e-aad9-cca8361c36a9.m4a",
+  "bed_stems": [
+    "../09_Guru_Brihaspati_108/audio/552cebe4-3f94-4ea1-85b3-102b16fad0ca.m4a",
+    "../09_Guru_Brihaspati_108/audio/29f44311-fbe1-4ab4-a904-6deff48a193c.m4a"
+  ],
+  "flow_full_mix": "../09_Guru_Brihaspati_108/audio/1c373d74-53d5-4856-96e0-63396232bfe8.m4a",
+  "line_sec": 12.0,
+  "manual_takes": [
+    [
+      66.51,
+      78.6
+    ],
+    [
+      78.6,
+      90.47
+    ],
+    [
+      127.09,
+      138.56
+    ],
+    [
+      138.56,
+      151.24
+    ]
+  ],
+  "count": 1008,
+  "takes": 4,
+  "gap_sec": 0.5,
+  "bed_db": -9,
+  "mantra_dev": "ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः",
+  "mantra_te": "ఓం గ్రాం గ్రీం గ్రౌం సః గురవే నమః",
+  "mantra_tr": "Om Graam Greem Graum Sah Gurave Namah",
+  "meaning": "Salutations to Guru Brihaspati, lord of Jupiter, giver of wisdom and good fortune",
+  "badge": "GURU BRIHASPATI MANTRA • 1008 TIMES",
+  "images_dir": "../09_Guru_Brihaspati_108/images",
+  "images": [
+    "guru_jupiter_lotus.jpg",
+    "guru_indra_court.jpg",
+    "guru_cave_dawn.jpg",
+    "guru_kacha_blessing.jpg",
+    "guru_thursday_puja.jpg",
+    "guru_portrait.jpg"
+  ],
+  "fonts_dir": "../mantra108/fonts",
+  "playlist": "Mantra 108 Times | Japa with Counter",
+  "out_name": "Om_Graam_Greem_Graum_Sah_Gurave_Namah_1008_Times",
+  "outro_title": "Om Gurave Namah",
+  "short_hook": "Chant with me",
+  "short_image": "guru_jupiter_lotus.jpg",
+  "thumb_shift": 60,
+  "thumb_dev": "ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः",
+  "story": [
+    {
+      "head": "Graam Greem Graum: Jupiter's seed sounds",
+      "text": "These three bija syllables are the seed sound of Guru, the planet Jupiter. 'Sah Gurave Namah' means: salutations to Him, the Guru."
+    },
+    {
+      "head": "The teacher of the gods",
+      "text": "Brihaspati, son of the sage Angiras, is the guru and priest of the devas. Indra, king of the gods, seeks his counsel before every battle."
+    },
+    {
+      "head": "Lord of prayer in the Rig Veda",
+      "text": "The Rig Veda praises Brihaspati as lord of sacred speech, who with his chant broke open the rock of Vala and set the hidden cows of light free."
+    },
+    {
+      "head": "He sent his own son to learn",
+      "text": "In the Mahabharata, Brihaspati sends his son Kacha to study under Shukracharya, the asuras' guru, to win the secret of reviving the dead."
+    },
+    {
+      "head": "Chanted on Thursdays",
+      "text": "Thursday is Guruvar, Brihaspati's day. Devotees wear yellow, offer chana dal, turmeric and bananas, and chant for wisdom, teachers' blessings and good fortune."
+    },
+    {
+      "head": "When Jupiter is weak",
+      "text": "In Jyotisha this bija mantra is the remedy for a weak Jupiter: for studies, marriage, children and steady growth. Chant it with a calm mind."
+    }
+  ],
+  "short_story": "Jupiter's seed mantra|chant it on Thursday",
+  "work_dir": "C:/PM_work/09b_Guru_Brihaspati_1008"
+}
