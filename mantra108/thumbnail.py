@@ -30,7 +30,14 @@ d.text((62, 40), badge, font=bf, fill="white")
 y = 140
 for t, sz, col in ((l1, 92, (255, 214, 90)), (l2, 92, (255, 255, 255))):
     d.text((40, y), t, font=F("Montserrat-Bold.ttf", sz), fill=col, stroke_width=6, stroke_fill=(0, 0, 0)); y += sz + 16
-d.text((44, y + 10), cfg["mantra_dev"], font=F("DevanagariBold.ttf", 78), fill=(255, 200, 70), stroke_width=4, stroke_fill=(0, 0, 0))
+dev = cfg.get("thumb_dev", cfg["mantra_dev"]); dsz = 78
+while dsz > 40 and d.textlength(dev, font=F("DevanagariBold.ttf", dsz)) > W - 100: dsz -= 2   # long mantras shrink to fit
+d.text((44, y + 10), dev, font=F("DevanagariBold.ttf", dsz), fill=(255, 200, 70), stroke_width=4, stroke_fill=(0, 0, 0))
+bx = 40                                   # optional benefit chips above the hook: config "thumb_benefits"
+for b in cfg.get("thumb_benefits", []):
+    bf2 = F("Montserrat-Bold.ttf", 34); bw2 = d.textlength(b, font=bf2)
+    d.rounded_rectangle([bx, H - 196, bx + bw2 + 36, H - 142], 27, fill=(25, 6, 0), outline=(255, 196, 40), width=3)
+    d.text((bx + 18, H - 192), b, font=bf2, fill=(255, 230, 160)); bx += bw2 + 52
 hw = d.textlength(hook, font=F("Montserrat-Bold.ttf", 42))
 d.rounded_rectangle([40, H - 116, 80 + hw, H - 44], 14, fill=(255, 196, 40))
 d.text((60, H - 110), hook, font=F("Montserrat-Bold.ttf", 42), fill=(40, 10, 0))

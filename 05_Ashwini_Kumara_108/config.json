@@ -1,0 +1,92 @@
+{
+  "vocal_stem": "audio/2ccef6aa-d9bc-4411-8a0a-82923970d26a.m4a",
+  "bed_stems": [
+    "audio/1a000cc4-747d-49d5-b343-97ea866b8f77.m4a",
+    "audio/e84ada83-fe57-4639-9d5d-2a781bfeb947.m4a"
+  ],
+  "flow_full_mix": "audio/fe3ebcec-48c9-49d7-bf9a-2d8016ae92b8.m4a",
+  "line_sec": 10.0,
+  "manual_takes": [
+    [
+      69.9,
+      79.5
+    ],
+    [
+      80.9,
+      91.4
+    ],
+    [
+      123.9,
+      133.4
+    ],
+    [
+      134.9,
+      145.3
+    ]
+  ],
+  "count": 108,
+  "takes": 4,
+  "gap_sec": 0.5,
+  "bed_db": -9,
+  "mantra_dev": "ॐ अश्विनीकुमाराभ्यां नमः",
+  "mantra_te": "ఓం అశ్వినీకుమారాభ్యాం నమః",
+  "mantra_tr": "Om Ashwini Kumarabhyam Namah",
+  "meaning": "Salutations to the twin Ashwini Kumaras, physicians of the gods: for health, healing and long life",
+  "badge": "ASHWINI KUMARA MANTRA • 108 TIMES",
+  "images_dir": "images",
+  "images": [
+    "ashwini_twins_lotus.jpg",
+    "ashwini_saranyu.jpg",
+    "ashwini_dawn_chariot.jpg",
+    "ashwini_chyavana.jpg",
+    "ashwini_ship_rescue.jpg",
+    "ashwini_nakshatra_puja.jpg"
+  ],
+  "fonts_dir": "../mantra108/fonts",
+  "playlist": "Mantra 108 Times | Japa with Counter",
+  "out_name": "Om_Ashwini_Kumarabhyam_Namah_108_Times",
+  "outro_title": "Arogyam Dehi",
+  "short_hook": "Chant with me",
+  "short_image": "ashwini_twins_lotus.jpg",
+  "thumb_shift": 60,
+  "thumb_dev": "ॐ अश्विनीकुमाराभ्यां नमः",
+  "story": [
+    {
+      "head": "To the two divine healers",
+      "text": "'Ashvini Kumarabhyam' is a dual form: it salutes both twins at once. Ashvin means 'of the horse', and Kumara means 'young prince'."
+    },
+    {
+      "head": "Sons of the Sun",
+      "text": "The Puranas tell that Saranyu, wife of Surya, could not bear his brilliance and left as a mare. Surya followed as a horse, and the twins Nasatya and Dasra were born."
+    },
+    {
+      "head": "Riders of the dawn",
+      "text": "In the Rig Veda the Ashvins drive a golden chariot across the sky just before Ushas, the dawn, bringing light, honey and help to all who call them."
+    },
+    {
+      "head": "Old sage made young again",
+      "text": "In the Mahabharata the Ashvins led the aged sage Chyavana into a pool and he rose young and strong. In thanks he won them a share of Soma with the gods."
+    },
+    {
+      "head": "They answer the call for help",
+      "text": "Rig Veda hymns praise their rescues: they lifted Bhujyu out of the ocean in their winged ships and gave the warrior queen Vishpala an iron leg."
+    },
+    {
+      "head": "Chanted for health",
+      "text": "The Ashvins rule Ashvini, the first of the 27 nakshatras. Devotees chant this mantra for healing, recovery from illness and a long, healthy life."
+    }
+  ],
+  "short_story": "The twin doctors of the gods|chant this for healing",
+  "benefits": [
+    "Good health & healing",
+    "Recovery from illness",
+    "Strength & long life",
+    "Ashvini nakshatra blessings"
+  ],
+  "thumb_benefits": [
+    "HEALTH",
+    "HEALING",
+    "RECOVERY",
+    "LONG LIFE"
+  ]
+}

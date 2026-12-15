@@ -54,7 +54,19 @@ def base():
     bw = d.textlength(cfg["badge"], font=f_badge) + 64
     d.rounded_rectangle([40, 36, 40 + bw, 98], 31, fill=(120, 30, 10, 220), outline=GOLD, width=2)
     d.text((72, 48), cfg["badge"], font=f_badge, fill=CREAM)
+    benefits_box(d)
     return im, d
+
+BENEFITS = cfg.get("benefits", [])      # optional: short benefit lines shown in a box under the counter all video long
+def benefits_box(d):
+    if not BENEFITS: return
+    fh, fb = F("Montserrat-Bold.ttf", 26), F("Montserrat-SemiBold.ttf", 28)
+    w = max([d.textlength("CHANTED FOR", font=fh)] + [d.textlength("• " + b, font=fb) for b in BENEFITS]) + 56
+    x1 = W - 60; x0 = x1 - w; y0 = 392; y1 = y0 + 62 + 42 * len(BENEFITS)
+    d.rounded_rectangle([x0, y0, x1, y1], 20, fill=(15, 6, 0, 175), outline=GOLD + (200,), width=2)
+    d.text((x0 + 28, y0 + 18), "CHANTED FOR", font=fh, fill=GOLD)
+    for i, b in enumerate(BENEFITS):
+        d.text((x0 + 28, y0 + 56 + 42 * i), "• " + b, font=fb, fill=CREAM)
 
 def lyrics(d):
     ctext(d, 700, cfg["mantra_dev"], f_dev, GOLD, 4)
