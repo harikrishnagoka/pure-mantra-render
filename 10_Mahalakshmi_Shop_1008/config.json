@@ -1,0 +1,84 @@
+{
+  "vocal_stem": "audio/gemini_song.m4a",
+  "bed_stems": [
+    "audio/gemini_bed.wav"
+  ],
+  "flow_full_mix": "audio/gemini_song.m4a",
+  "line_sec": 6.35,
+  "manual_takes": [
+    [
+      12.82,
+      19.22
+    ],
+    [
+      19.22,
+      25.57
+    ]
+  ],
+  "count": 1008,
+  "takes": 2,
+  "gap_sec": 0.0,
+  "bed_db": -14,
+  "mantra_dev": "ॐ श्रीं ह्रीं क्लीं महालक्ष्म्यै नमः",
+  "mantra_te": "ఓం శ్రీం హ్రీం క్లీం మహాలక్ష్మ్యై నమః",
+  "mantra_tr": "Om Shreem Hreem Kleem Mahalakshmyai Namah",
+  "meaning": "Salutations to Mahalakshmi, goddess of wealth: bless my shop with customers, sales and prosperity",
+  "badge": "MAHALAKSHMI MANTRA FOR SHOP • 1008 TIMES",
+  "images_dir": "images",
+  "images": [
+    "lakshmi_gaja_lotus.jpg",
+    "lakshmi_ocean_churning.jpg",
+    "lakshmi_rukmini.jpg",
+    "lakshmi_shop_morning.jpg",
+    "lakshmi_chopda_puja.jpg",
+    "lakshmi_busy_shop.jpg"
+  ],
+  "fonts_dir": "../mantra108/fonts",
+  "playlist": "Mantra 108 Times | Japa with Counter",
+  "out_name": "Om_Shreem_Hreem_Kleem_Mahalakshmyai_Namah_1008_Times",
+  "outro_title": "Shubh Labh",
+  "short_hook": "Chant with me",
+  "short_image": "lakshmi_busy_shop.jpg",
+  "thumb_shift": 60,
+  "thumb_dev": "ॐ श्रीं ह्रीं क्लीं महालक्ष्म्यै नमः",
+  "work_dir": "C:/PM_work/10_Mahalakshmi_Shop_1008",
+  "benefits": [
+    "More customers to your shop",
+    "Steady sales & income",
+    "Money that stays & grows",
+    "Debts cleared, peace of mind"
+  ],
+  "thumb_benefits": [
+    "CUSTOMERS",
+    "SALES",
+    "MONEY",
+    "PROFIT"
+  ],
+  "story": [
+    {
+      "head": "Shreem, Hreem, Kleem: three seed sounds",
+      "text": "Shreem is the bija of Lakshmi, wealth and grace. Hreem is the seed of the Devi's power. Kleem is the seed of attraction: it draws good things to you. Mahalakshmyai Namah: salutations to Mahalakshmi."
+    },
+    {
+      "head": "Born from the churning ocean",
+      "text": "The Puranas tell that when the gods and asuras churned the ocean of milk, Lakshmi rose from the waves seated on a lotus, and chose Vishnu as her lord."
+    },
+    {
+      "head": "Where Lakshmi chooses to live",
+      "text": "In the Mahabharata, Lakshmi tells Rukmini she stays with people who are truthful, hard-working, clean and generous, and leaves those who are lazy, quarrelsome or dishonest."
+    },
+    {
+      "head": "The shopkeeper's morning",
+      "text": "Across India, traders sweep the shop, hang fresh flowers and mango leaves, and light a lamp before Lakshmi and Ganesha before the first sale of the day."
+    },
+    {
+      "head": "Shubh Labh: new books for the year",
+      "text": "On Diwali, merchant families do Chopda Puja: new account books are marked with kumkum and offered to Lakshmi and Ganesha for auspicious (shubh) profit (labh)."
+    },
+    {
+      "head": "Chant it in your shop",
+      "text": "Play this mantra softly when you open the shop, especially on Fridays, Lakshmi's day. Keep the counter clean, deal honestly, and let customers and money come to you."
+    }
+  ],
+  "short_story": "Shopkeepers chant this|to bring in customers"
+}
