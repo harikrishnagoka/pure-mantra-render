@@ -1,0 +1,76 @@
+{
+ "count": 1008,
+ "takes": 1,
+ "gap_sec": 0.0,
+ "bed_db": -14,
+ "mantra_dev": "ॐ हं हनुमते नमः",
+ "mantra_te": "ఓం హం హనుమతే నమః",
+ "mantra_tr": "Om Ham Hanumate Namah",
+ "meaning": "Salutations to Hanuman: give me courage, strength and freedom from fear",
+ "badge": "HANUMAN MANTRA • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "mano_bow.jpg",
+  "mano_leap.jpg",
+  "mano_wind.jpg",
+  "mano_meditate.jpg",
+  "mano_messenger.jpg",
+  "mano_workday.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Om_Ham_Hanumate_Namah_1008_Times",
+ "outro_title": "Jai Bajrangbali",
+ "short_hook": "Chant with me",
+ "short_image": "mano_leap.jpg",
+ "thumb_shift": 60,
+ "thumb_dev": "ॐ हं हनुमते नमः",
+ "work_dir": "C:/PM_work/18_Om_Ham_Hanumate_1008",
+ "benefits": [
+  "Courage, freedom from fear",
+  "Strength in body & mind",
+  "A steady mind at work",
+  "Success in hard tasks"
+ ],
+ "thumb_benefits": [
+  "COURAGE",
+  "STRENGTH",
+  "NO FEAR"
+ ],
+ "story": [
+  {
+   "head": "Ham: Hanuman's seed sound",
+   "text": "Ham is the bija of Hanuman. Om Ham Hanumate Namah means salutations to Hanuman, devotee of Rama."
+  },
+  {
+   "head": "The leap to Lanka",
+   "text": "In the Ramayana, Hanuman crosses the ocean to Lanka to find Sita. The task in front of you is crossable too."
+  },
+  {
+   "head": "Son of the wind",
+   "text": "Hanuman is the son of Vayu, the wind god, remembered for his speed and his great strength."
+  },
+  {
+   "head": "A steady mind",
+   "text": "He is praised as master of his senses and foremost among the wise. Strength starts with a calm mind."
+  },
+  {
+   "head": "Rama's messenger",
+   "text": "Hanuman carried Rama's ring to Sita in the Ashoka garden. He is the model of work done faithfully."
+  },
+  {
+   "head": "Before the working day",
+   "text": "Chant it before you start work, especially on Tuesdays and Saturdays, when you feel fear or weakness."
+  }
+ ],
+ "short_story": "Heavy day at work?|Chant this first",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 12.95,
+ "manual_takes": [
+  [
+   42.15,
+   55.1
+  ]
+ ]
+}
