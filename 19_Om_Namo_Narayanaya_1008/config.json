@@ -1,0 +1,87 @@
+{
+ "count": 1008,
+ "takes": 3,
+ "gap_sec": 0.0,
+ "bed_db": -16,
+ "mantra_dev": "ॐ नमो नारायणाय",
+ "mantra_te": "ఓం నమో నారాయణాయ",
+ "mantra_tr": "Om Namo Narayanaya",
+ "meaning": "Salutations to Narayana, the refuge of all beings",
+ "badge": "VAIKUNTA EKADASI • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "nara_form.jpg",
+  "nara_shesha.jpg",
+  "nara_dwaram.jpg",
+  "nara_garuda.jpg",
+  "nara_narada.jpg",
+  "nara_vigil.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Om_Namo_Narayanaya_1008_Times",
+ "outro_title": "Govinda Govinda",
+ "short_hook": "Chant with me",
+ "short_image": "nara_dwaram.jpg",
+ "thumb_shift": 60,
+ "thumb_dev": "ॐ नमो नारायणाय",
+ "work_dir": "C:/PM_work/19_Om_Namo_Narayanaya_1008",
+ "benefits": [
+  "Vaikunta Ekadasi prayer",
+  "Peace of mind",
+  "Refuge & protection",
+  "Devotion and blessings"
+ ],
+ "thumb_benefits": [
+  "PEACE",
+  "BLESSINGS",
+  "MOKSHA"
+ ],
+ "story": [
+  {
+   "head": "Eight syllables",
+   "text": "Om Namo Narayanaya is the Ashtakshari, the eight-syllable mantra of Vishnu, praised in the Narayana Upanishad."
+  },
+  {
+   "head": "Narayana on Shesha",
+   "text": "Narayana rests on the serpent Shesha in the ocean of milk, with Lakshmi at his feet. He is the refuge of all beings."
+  },
+  {
+   "head": "The Vaikunta gate",
+   "text": "On Vaikunta Ekadasi, Vishnu temples open the northern Vaikunta Dwaram, and devotees pass through it for darshan."
+  },
+  {
+   "head": "Mukkoti Ekadasi",
+   "text": "Telugu homes call it Mukkoti Ekadasi: it is said that three crore gods come with Vishnu to give darshan on this day."
+  },
+  {
+   "head": "Narada's song",
+   "text": "The sage Narada is remembered for carrying the name of Narayana wherever he goes, singing it with his tambura."
+  },
+  {
+   "head": "Fast and keep vigil",
+   "text": "Devotees fast, keep a night vigil and repeat the name. Chant with the counter, one mala or all nine."
+  }
+ ],
+ "short_story": "Today is Vaikunta Ekadasi|Chant these 8 syllables",
+ "vocal_stem": "audio/full.m4a",
+ "flow_full_mix": "audio/full.m4a",
+ "bed_stems": [
+  "audio/bed.wav"
+ ],
+ "line_sec": 8.0,
+ "manual_takes": [
+  [
+   12.0,
+   20.0
+  ],
+  [
+   24.0,
+   32.0
+  ],
+  [
+   32.0,
+   40.0
+  ]
+ ]
+}
