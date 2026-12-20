@@ -1,0 +1,85 @@
+{
+ "count": 1008,
+ "takes": 3,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "सर्वाबाधाविनिर्मुक्तो धनधान्यसमन्वितः\nमनुष्यो मत्प्रसादेन भविष्यति न संशयः",
+ "mantra_te": "సర్వాబాధావినిర్ముక్తో ధనధాన్యసమన్వితః\nమనుష్యో మత్ప్రసాదేన భవిష్యతి న సంశయః",
+ "mantra_tr": "Sarvabadha Vinirmukto Dhana Dhanya Samanvitah\nManushyo Mat Prasadena Bhavishyati Na Samshayah",
+ "meaning": "By my grace a person is freed from every obstacle and blessed with wealth and grain",
+ "badge": "DURGA MANTRA • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "sbv_durga_lion.jpg",
+  "sbv_king.jpg",
+  "sbv_merchant.jpg",
+  "sbv_sage.jpg",
+  "sbv_light.jpg",
+  "sbv_family.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Sarvabadha_Vinirmukto_1008_Times",
+ "outro_title": "Jai Mata Di",
+ "short_hook": "Chant with me",
+ "short_image": "sbv_durga_lion.jpg",
+ "thumb_shift": 60,
+ "thumb_dev": "सर्वाबाधाविनिर्मुक्तो",
+ "work_dir": "C:/PM_work/20_Sarvabadha_Vinirmukto_1008",
+ "benefits": [
+  "Relief from burdens",
+  "Strength against obstacles",
+  "Wealth & grain at home",
+  "A lighter mind at work"
+ ],
+ "thumb_benefits": [
+  "RELIEF",
+  "OBSTACLES",
+  "PROSPERITY"
+ ],
+ "story": [
+  {
+   "head": "The Devi's own promise",
+   "text": "This verse is spoken by the Goddess herself in chapter 12 of the Devi Mahatmya (Durga Saptashati), part of the Markandeya Purana."
+  },
+  {
+   "head": "A king who lost everything",
+   "text": "King Suratha was defeated, and his own ministers took his treasury. Heavy at heart, he rode alone into the forest."
+  },
+  {
+   "head": "A merchant turned out",
+   "text": "The merchant Samadhi was driven from home by his family for his wealth, yet he could not stop worrying about them."
+  },
+  {
+   "head": "In the sage's hermitage",
+   "text": "Both came to the sage Medhas and asked why their minds were still so troubled. He answered by telling them of the Devi."
+  },
+  {
+   "head": "Light against darkness",
+   "text": "In his story the Goddess rises from the gathered light of the gods to remove what they could not face alone."
+  },
+  {
+   "head": "For the heavy days",
+   "text": "Devotees chant it when work and duties weigh on them. Light a lamp, chant, and offer the burden to the Mother."
+  }
+ ],
+ "short_story": "Work pressure too heavy?|The Devi's own promise",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 8.5,
+ "manual_takes": [
+  [
+   0.45,
+   8.98
+  ],
+  [
+   8.98,
+   17.65
+  ],
+  [
+   22.0,
+   30.12
+  ]
+ ],
+ "title_tr": "Sarvabadha Vinirmukto"
+}

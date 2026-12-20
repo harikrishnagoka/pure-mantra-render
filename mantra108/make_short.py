@@ -36,7 +36,7 @@ def frame(k, card=False):
     hook = cfg.get("short_story") or cfg.get("short_hook", "Chant with me")
     hl = [l for l in hook.replace("🙏", "").strip().split("|")]          # "|" splits a long story line in two
     for j, t in enumerate(hl[:2]): ct(d, 110 + 82 * j, t.strip(), F("Montserrat-Bold.ttf", 62), CREAM, 5)
-    ct(d, 110 + 82 * min(2, len(hl)) + 12, cfg["mantra_tr"].upper(), F("Cinzel.ttf", 56), GOLD, 4)
+    ct(d, 110 + 82 * min(2, len(hl)) + 12, cfg.get("title_tr", cfg["mantra_tr"]).upper(), F("Cinzel.ttf", 56), GOLD, 4)
     if card:
         ct(d, 1250, f"Full {NC} chants", F("Montserrat-Bold.ttf", 84), GOLD, 5)
         ct(d, 1360, "with counter on the channel", F("Montserrat-SemiBold.ttf", 52), CREAM, 4)
@@ -49,9 +49,13 @@ def frame(k, card=False):
         fn = F("Montserrat-Bold.ttf", 110); s = str(k)
         d.text((cx - d.textlength(s, font=fn) / 2, cy - 84), s, font=fn, fill=CREAM)
         fo = F("Montserrat-SemiBold.ttf", 28); d.text((cx - d.textlength(f"of {NC}", font=fo) / 2, cy + 36), f"of {NC}", font=fo, fill=GOLD)
-        ct(d, 1460, cfg["mantra_dev"], F("DevanagariBold.ttf", 104), GOLD, 5)
-        ct(d, 1610, cfg["mantra_te"], F("", 60, TE), (255, 228, 170))
-        ct(d, 1710, cfg["meaning"], F("Montserrat-SemiBold.ttf", 30), (230, 210, 175), 2)
+        if "\n" in cfg["mantra_dev"]:  # two-line verse
+            for i, t in enumerate(cfg["mantra_dev"].split("\n")[:2]): ct(d, 1446 + 78 * i, t, F("DevanagariBold.ttf", 62), GOLD, 5)
+            for i, t in enumerate(cfg["mantra_te"].split("\n")[:2]): ct(d, 1612 + 62 * i, t, F("", 42, TE), (255, 228, 170))
+        else:
+            ct(d, 1460, cfg["mantra_dev"], F("DevanagariBold.ttf", 104), GOLD, 5)
+            ct(d, 1610, cfg["mantra_te"], F("", 60, TE), (255, 228, 170))
+        ct(d, 1740, cfg["meaning"], F("Montserrat-SemiBold.ttf", 30), (230, 210, 175), 2)
         ct(d, 1800, f"Full {NC} with counter  ▶  Pure Mantra", F("Montserrat-Bold.ttf", 38), SAFF, 3)
     return im
 

@@ -69,6 +69,13 @@ def benefits_box(d):
         d.text((x0 + 28, y0 + 56 + 42 * i), "• " + b, font=fb, fill=CREAM)
 
 def lyrics(d):
+    dev, te, tr = (cfg[k].split("\n") for k in ("mantra_dev", "mantra_te", "mantra_tr"))
+    if len(dev) > 1:                      # two-line verses: smaller type, stacked
+        for i, t in enumerate(dev[:2]): ctext(d, 650 + 76 * i, t, F("DevanagariBold.ttf", 60), GOLD, 4)
+        for i, t in enumerate(te[:2]): ctext(d, 812 + 52 * i, t, F("", 38, TE_FONT), (255, 228, 170))
+        for i, t in enumerate(tr[:2]): ctext(d, 926 + 38 * i, t.upper(), F("Montserrat-Bold.ttf", 28), CREAM)
+        ctext(d, 1012, cfg["meaning"], f_mean, (230, 210, 175), 2)
+        return
     ctext(d, 700, cfg["mantra_dev"], f_dev, GOLD, 4)
     ctext(d, 822, cfg["mantra_te"], f_te, (255, 228, 170))
     ctext(d, 900, cfg["mantra_tr"].upper(), f_tr, CREAM)
@@ -119,7 +126,7 @@ def fit_title(d, s, size=84):   # long mantras shrink so the intro/outro title s
 entries = []
 # intro
 im, d = base()
-ctext(d, 300, cfg["mantra_tr"], fit_title(d, cfg["mantra_tr"]), GOLD, 5)
+ctext(d, 300, cfg.get("title_tr", cfg["mantra_tr"]), fit_title(d, cfg.get("title_tr", cfg["mantra_tr"])), GOLD, 5)
 ctext(d, 410, f"{N} TIMES  •  CHANT ALONG", f_sub, CREAM)
 lyrics(d); counter(d, 0)
 p = OV / "intro.png"; im.save(p); entries.append((p, 0.0))
