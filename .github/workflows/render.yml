@@ -15,6 +15,9 @@ on:
         type: boolean
         default: false
 
+permissions:
+  contents: write
+
 jobs:
   render:
     runs-on: ubuntu-latest
@@ -60,10 +63,14 @@ jobs:
       - name: Copy timeline (for chapters)
         run: cp "$MANTRA_WORK_ROOT/$VIDEO/timeline.json" "$VIDEO/renders/" || true
 
-      - name: Upload renders
-        uses: actions/upload-artifact@v4
-        with:
-          name: ${{ inputs.video }}
-          path: ${{ inputs.video }}/renders/
-          compression-level: 0
-          retention-days: 14
+      - name: Save renders as a release (artifact storage is only 500 MB)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.preview_only && 'preview' || 'render' }}-${{ inputs.video }}
+        run: |
+          shopt -s nullglob
+          files=("$VIDEO"/renders/*)
+          [ ${#files[@]} -gt 0 ] || { echo "nothing rendered"; exit 1; }
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "Render output; the daily publisher deletes render-* releases 24 h after posting"
+          for n in 1 2 3; do gh release upload "$TAG" "${files[@]}" --clobber && exit 0; sleep 20; done
+          exit 1
