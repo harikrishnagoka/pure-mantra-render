@@ -1,0 +1,86 @@
+{
+ "count": 1008,
+ "takes": 3,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "ॐ शान्तिः शान्तिः शान्तिः",
+ "mantra_te": "",
+ "mantra_tr": "Om Shanti Shanti Shanti",
+ "title_tr": "Om Shanti Shanti Shanti",
+ "meaning": "Om, peace, peace, peace",
+ "badge": "SHANTI MANTRA • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "sha_1.jpg",
+  "sha_2.jpg",
+  "sha_3.jpg",
+  "sha_4.jpg",
+  "sha_5.jpg",
+  "sha_6.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Om_Shanti_Shanti_Shanti_1008_Times",
+ "outro_title": "Om Shanti Shanti Shanti",
+ "short_image": "sha_1.jpg",
+ "thumb_shift": 60,
+ "work_dir": "C:/PM_work/23_Om_Shanti_1008",
+ "benefits": [
+  "A restful mind",
+  "Winding down for sleep",
+  "Easing a busy day",
+  "Deep relaxation"
+ ],
+ "thumb_benefits": [
+  "DEEP SLEEP",
+  "CALM MIND",
+  "PEACE"
+ ],
+ "story": [
+  {
+   "head": "Shanti means peace",
+   "text": "Shanti is the Sanskrit word for peace, stillness and rest."
+  },
+  {
+   "head": "Why three times?",
+   "text": "The three are traditionally said for peace from nature, from other beings, and from within."
+  },
+  {
+   "head": "An ancient closing",
+   "text": "Many Upanishad prayers end with these same words."
+  },
+  {
+   "head": "Let the day go",
+   "text": "With each Shanti, soften your jaw, then your shoulders, then your hands."
+  },
+  {
+   "head": "No need to count",
+   "text": "The counter keeps count for you. If sleep comes, let it come."
+  },
+  {
+   "head": "Peace within",
+   "text": "You cannot quiet the whole world, but you can begin with one slow breath."
+  }
+ ],
+ "short_story": "Mind still racing at night?|Breathe: peace, peace, peace",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ],
+ "line_sec": 4.85,
+ "manual_takes": [
+  [
+   20.75,
+   25.65
+  ],
+  [
+   25.65,
+   30.5
+  ],
+  [
+   30.5,
+   35.35
+  ]
+ ]
+}

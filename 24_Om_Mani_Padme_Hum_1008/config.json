@@ -1,0 +1,86 @@
+{
+ "count": 1008,
+ "takes": 3,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "ॐ मणि पद्मे हूँ",
+ "mantra_te": "",
+ "mantra_tr": "Om Mani Padme Hum",
+ "title_tr": "Om Mani Padme Hum",
+ "meaning": "The six-syllable mantra of compassion",
+ "badge": "COMPASSION MANTRA • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "man_1.jpg",
+  "man_2.jpg",
+  "man_3.jpg",
+  "man_4.jpg",
+  "man_5.jpg",
+  "man_6.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Om_Mani_Padme_Hum_1008_Times",
+ "outro_title": "Om Mani Padme Hum",
+ "short_image": "man_1.jpg",
+ "thumb_shift": 60,
+ "work_dir": "C:/PM_work/24_Om_Mani_Padme_Hum_1008",
+ "benefits": [
+  "Compassion",
+  "A gentle heart",
+  "Focus in meditation",
+  "Letting go of anger"
+ ],
+ "thumb_benefits": [
+  "COMPASSION",
+  "CALM",
+  "MEDITATION"
+ ],
+ "story": [
+  {
+   "head": "Six syllables",
+   "text": "Om Ma Ni Pad Me Hum is one of the best loved mantras in the Buddhist world."
+  },
+  {
+   "head": "Who is it for?",
+   "text": "It is the mantra of Avalokiteshvara, the bodhisattva of compassion, called Chenrezig in Tibet."
+  },
+  {
+   "head": "Jewel and lotus",
+   "text": "Mani means jewel and Padme points to the lotus, which rises clean from muddy water."
+  },
+  {
+   "head": "Carved in stone",
+   "text": "In the Himalayas it is carved on stones, printed on prayer flags and set inside prayer wheels."
+  },
+  {
+   "head": "Compassion for yourself",
+   "text": "Begin by wishing yourself well. A tired heart has little left to give."
+  },
+  {
+   "head": "Then for others",
+   "text": "Let the same warmth reach someone who is hurting today."
+  }
+ ],
+ "short_story": "Anger or worry inside?|Six syllables of compassion",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ],
+ "line_sec": 2.34,
+ "manual_takes": [
+  [
+   14.4,
+   16.74
+  ],
+  [
+   16.74,
+   19.08
+  ],
+  [
+   19.08,
+   21.42
+  ]
+ ]
+}

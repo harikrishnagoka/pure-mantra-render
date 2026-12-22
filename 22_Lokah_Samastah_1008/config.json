@@ -1,0 +1,86 @@
+{
+ "count": 1008,
+ "takes": 3,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "लोकाः समस्ताः सुखिनो भवन्तु",
+ "mantra_te": "",
+ "mantra_tr": "Lokah Samastah Sukhino Bhavantu",
+ "title_tr": "Lokah Samastah Sukhino Bhavantu",
+ "meaning": "May all beings everywhere be happy and free",
+ "badge": "PEACE MANTRA • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "lok_1.jpg",
+  "lok_2.jpg",
+  "lok_3.jpg",
+  "lok_4.jpg",
+  "lok_5.jpg",
+  "lok_6.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Lokah_Samastah_Sukhino_Bhavantu_1008_Times",
+ "outro_title": "Lokah Samastah Sukhino Bhavantu",
+ "short_image": "lok_1.jpg",
+ "thumb_shift": 60,
+ "work_dir": "C:/PM_work/22_Lokah_Samastah_1008",
+ "benefits": [
+  "Loving kindness",
+  "A calm heart",
+  "Yoga and meditation",
+  "World peace prayer"
+ ],
+ "thumb_benefits": [
+  "INNER PEACE",
+  "KINDNESS",
+  "YOGA"
+ ],
+ "story": [
+  {
+   "head": "A wish for everyone",
+   "text": "Lokah Samastah Sukhino Bhavantu means: may all beings, in every world, be happy and free."
+  },
+  {
+   "head": "Where you hear it",
+   "text": "It is widely chanted at the close of yoga and meditation classes around the world."
+  },
+  {
+   "head": "Every being",
+   "text": "The wish leaves nobody out: friends, strangers, animals, and even those we find difficult."
+  },
+  {
+   "head": "Begin with breath",
+   "text": "Sit comfortably, breathe out slowly, and let each line ride one gentle breath."
+  },
+  {
+   "head": "Send it outward",
+   "text": "Picture your family, then your city, then the whole Earth receiving the wish."
+  },
+  {
+   "head": "Live the prayer",
+   "text": "After chanting, offer one small kindness today. That is the mantra in action."
+  }
+ ],
+ "short_story": "The world feels heavy?|Send one wish to every being",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ],
+ "line_sec": 4.0,
+ "manual_takes": [
+  [
+   12.45,
+   16.45
+  ],
+  [
+   16.45,
+   20.45
+  ],
+  [
+   20.45,
+   24.45
+  ]
+ ]
+}
