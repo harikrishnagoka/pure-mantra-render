@@ -161,6 +161,8 @@ for k, name in enumerate(imgs):
     c = WORK / f"bg_{k}.mp4"
     if not c.exists():
         frac = f"(t/{seg:.2f})" if k % 2 == 0 else f"(1-t/{seg:.2f})"
+        px = (cfg.get("pan") or [])[k:k + 1]     # optional [start, end] crop offset (0-240) per picture, to keep faces clear of the boxes
+        if px and px[0]: frac = f"(({px[0][0]}+({px[0][1] - px[0][0]})*t/{seg:.2f})/240)"
         vf = f"scale=2160:-2,crop={W}:{H}:x='(iw-{W})*{frac}':y='(ih-{H})/2',fps={FPS},format=yuv420p"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", str((VD / cfg["images_dir"]) / name), "-t", f"{seg:.3f}",
                         "-vf", vf, *venc(20, 2), str(c)], check=True)
