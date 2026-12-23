@@ -1,0 +1,87 @@
+{
+ "count": 1008,
+ "takes": 4,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "प्रणम्य शिरसा देवं गौरीपुत्रं विनायकम्\nभक्तावासं स्मरेन्नित्यमायुःकामार्थसिद्धये",
+ "mantra_te": "ప్రణమ్య శిరసా దేవం గౌరీపుత్రం వినాయకం\nభక్తావాసం స్మరేన్నిత్యమాయుఃకామార్థసిద్ధయే",
+ "mantra_tr": "Pranamya Shirasa Devam Gauri Putram Vinayakam\nBhaktavasam Smaren Nityam Ayuh Kamartha Siddhaye",
+ "title_tr": "Pranamya Shirasa Devam",
+ "meaning": "Bowing to Vinayaka, son of Gauri, I remember him daily for long life, wishes and success",
+ "badge": "GANESHA PRAYER • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "ganesha_1.jpg",
+  "ganesha_2.jpg",
+  "ganesha_3.jpg",
+  "ganesha_4.jpg",
+  "ganesha_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Pranamya_Shirasa_Devam_1008_Times",
+ "outro_title": "Jai Ganesha",
+ "short_image": "ganesha_1s.jpg",
+ "short_focus": 0.76,
+ "thumb_shift": 60,
+ "thumb_dev": "प्रणम्य शिरसा देवं",
+ "work_dir": "C:/PM_work/30_Pranamya_Shirasa_Ganesha_1008",
+ "benefits": [
+  "Success in studies",
+  "New beginnings",
+  "Obstacles on the way",
+  "Long life & good wishes"
+ ],
+ "thumb_benefits": [
+  "STUDENTS",
+  "NEW START",
+  "SUCCESS"
+ ],
+ "story": [
+  {
+   "head": "Bow first, then begin",
+   "text": "Pranamya shirasa devam: having bowed the head to the Lord. The verse asks the student to begin with humility."
+  },
+  {
+   "head": "Son of Gauri",
+   "text": "Gauri putram Vinayakam: Vinayaka, the beloved son of Gauri, is remembered before every study, journey and celebration."
+  },
+  {
+   "head": "The race around the world",
+   "text": "Asked to circle the world, Kartikeya flew off on his peacock. Ganesha walked around his parents and said: you are my world."
+  },
+  {
+   "head": "Twelve names follow",
+   "text": "After this verse the stotram gives twelve names, from Vakratunda and Ekadanta to Ganapati and Gajanana."
+  },
+  {
+   "head": "Every day, not only exam day",
+   "text": "Smaren nityam means remember daily. Chant on Wednesday mornings, open the first page, and do a little every day."
+  }
+ ],
+ "short_story": "Starting something new?|Bow to Ganesha first",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 11.92,
+ "manual_takes": [
+  [
+   11.91,
+   23.97
+  ],
+  [
+   24.01,
+   36.0
+  ],
+  [
+   48.06,
+   59.91
+  ],
+  [
+   96.03,
+   107.82
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}

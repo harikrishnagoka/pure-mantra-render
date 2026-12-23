@@ -1,0 +1,83 @@
+{
+ "count": 1008,
+ "takes": 3,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "सं पूषन्नध्वनस्तिर व्यंहो विमुचो नपात्\nसक्ष्वा देव प्र णस्पुरः",
+ "mantra_te": "సం పూషన్నధ్వనస్తిర వ్యంహో విముచో నపాత్\nసక్ష్వా దేవ ప్ర ణస్పురః",
+ "mantra_tr": "Sam Pushann Adhvanas Tira Vyamho Vimucho Napat\nSakshva Deva Pra Nas Purah",
+ "title_tr": "Sam Pushann Adhvanas Tira",
+ "meaning": "O Pushan, carry us across the roads, clear away the trouble; go before us, O god",
+ "badge": "VEDIC TRAVEL PRAYER • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "pushan_1.jpg",
+  "pushan_2.jpg",
+  "pushan_3.jpg",
+  "pushan_4.jpg",
+  "pushan_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Pushan_Safe_Journey_1008_Times",
+ "outro_title": "Travel Safely",
+ "short_image": "pushan_1s.jpg",
+ "short_focus": 0.76,
+ "thumb_shift": 60,
+ "thumb_dev": "सं पूषन्नध्वनस्तिर",
+ "work_dir": "C:/PM_work/29_Pushan_Safe_Journey_1008",
+ "benefits": [
+  "A safe journey",
+  "Family on the road",
+  "Drivers & pilgrims",
+  "A clear path ahead"
+ ],
+ "thumb_benefits": [
+  "SAFE TRAVEL",
+  "FAMILY",
+  "PILGRIMS"
+ ],
+ "story": [
+  {
+   "head": "Who is Pushan?",
+   "text": "Pushan is the Vedic guardian of roads and travellers. In the Rig Veda he knows every path and brings the lost safely home."
+  },
+  {
+   "head": "A chariot drawn by goats",
+   "text": "The hymns give him a simple car drawn by goats, sure-footed on every hill, and a goad to guide the herds."
+  },
+  {
+   "head": "Go before us",
+   "text": "Sakshva deva pra nas purah: walk ahead of us, O god. The traveller does not ask for speed, only for a guide in front."
+  },
+  {
+   "head": "Keep danger off the road",
+   "text": "The next verses of the hymn ask Pushan to drive away the wolf and the robber who lie in wait beside the path."
+  },
+  {
+   "head": "Before you start the car",
+   "text": "Say it before a long drive, a train or a pilgrimage. Pray, wear your seat belt, drive slowly, and reach home safely."
+  }
+ ],
+ "short_story": "Travelling this week?|A Rig Veda prayer for the road",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 8.4,
+ "manual_takes": [
+  [
+   8.05,
+   16.43
+  ],
+  [
+   44.07,
+   52.44
+  ],
+  [
+   80.03,
+   88.47
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}

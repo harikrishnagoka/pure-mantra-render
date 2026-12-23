@@ -1,0 +1,84 @@
+{
+ "count": 1008,
+ "takes": 4,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "देवकीसुत गोविन्द वासुदेव जगत्पते\nदेहि मे तनयं कृष्ण त्वामहं शरणं गतः",
+ "mantra_te": "దేవకీసుత గోవింద వాసుదేవ జగత్పతే\nదేహి మే తనయం కృష్ణ త్వామహం శరణం గతః",
+ "mantra_tr": "Devaki Suta Govinda Vasudeva Jagatpate\nDehi Me Tanayam Krishna Tvam Aham Sharanam Gatah",
+ "title_tr": "Devaki Suta Govinda",
+ "meaning": "Son of Devaki, Govinda, lord of the world, grant me a child; I take refuge in you",
+ "badge": "SANTANA GOPALA • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "santana_1.jpg",
+  "santana_2.jpg",
+  "santana_3.jpg",
+  "santana_4.jpg",
+  "santana_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Santana_Gopala_Mantra_1008_Times",
+ "outro_title": "Jai Bala Gopala",
+ "short_image": "santana_1s.jpg",
+ "short_focus": 0.76,
+ "thumb_shift": 60,
+ "thumb_dev": "देवकीसुत गोविन्द",
+ "work_dir": "C:/PM_work/37_Santana_Gopala_1008",
+ "benefits": [
+  "Couples hoping for a child",
+  "Hope while waiting",
+  "A mother's strength",
+  "Children's well-being"
+ ],
+ "thumb_benefits": [
+  "CHILD",
+  "HOPE",
+  "FAMILY"
+ ],
+ "story": [
+  {
+   "head": "Son of Devaki",
+   "text": "The mantra begins with a mother's name. Devaki waited in prison through great sorrow before Krishna was born to her."
+  },
+  {
+   "head": "Born at midnight",
+   "text": "Krishna was born at midnight, and Vasudeva carried him across the Yamuna to safety in Gokula."
+  },
+  {
+   "head": "Yashoda's joy",
+   "text": "Yashoda raised him as her own. The love between her and little Krishna is the heart of countless songs."
+  },
+  {
+   "head": "He brings children home",
+   "text": "The Bhagavata Purana tells how Krishna brought back the lost son of his teacher Sandipani, as his gift to his guru."
+  },
+  {
+   "head": "Gently, together",
+   "text": "Chant it as a couple with a small lamp and butter for Bala Krishna. It goes alongside medical care, not in place of it."
+  }
+ ],
+ "short_story": "Waiting for a little one?|A prayer to Bala Krishna",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 11.82,
+ "manual_takes": [
+  [
+   12.02,
+   24.03
+  ],
+  [
+   36.46,
+   48.04
+  ],
+  [
+   48.08,
+   59.76
+  ],
+  [
+   72.24,
+   84.26
+  ]
+ ]
+}

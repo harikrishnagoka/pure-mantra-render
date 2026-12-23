@@ -1,0 +1,83 @@
+{
+ "count": 1008,
+ "takes": 3,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "ॐ धन्वन्तरये नमः",
+ "mantra_te": "ఓం ధన్వంతరయే నమః",
+ "mantra_tr": "Om Dhanvantaraye Namah",
+ "title_tr": "Om Dhanvantaraye Namah",
+ "meaning": "Om, I bow to Dhanvantari, the physician of the gods",
+ "badge": "DHANVANTARI MANTRA • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "dhanvantari_1.jpg",
+  "dhanvantari_2.jpg",
+  "dhanvantari_3.jpg",
+  "dhanvantari_4.jpg",
+  "dhanvantari_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Om_Dhanvantaraye_Namah_1008_Times",
+ "outro_title": "Sarve Santu Niramayah",
+ "short_image": "dhanvantari_1s.jpg",
+ "short_focus": 0.76,
+ "thumb_shift": 60,
+ "thumb_dev": "ॐ धन्वन्तरये नमः",
+ "work_dir": "C:/PM_work/35_Om_Dhanvantaraye_1008",
+ "benefits": [
+  "Prayer for good health",
+  "Strength in illness",
+  "Caregivers & doctors",
+  "Peace during treatment"
+ ],
+ "thumb_benefits": [
+  "HEALTH",
+  "HEALING",
+  "STRENGTH"
+ ],
+ "story": [
+  {
+   "head": "Physician of the gods",
+   "text": "Dhanvantari is honoured as the divine physician and the lord of Ayurveda, the traditional Indian science of life."
+  },
+  {
+   "head": "From the ocean of milk",
+   "text": "When gods and demons churned the ocean, he rose at last from the waves, dark-skinned and radiant, in yellow silk."
+  },
+  {
+   "head": "The pot of nectar",
+   "text": "In his hands was the kalasha of amrita, the nectar of immortality. It is still the emblem most linked with his name."
+  },
+  {
+   "head": "Teacher of healers",
+   "text": "Sushruta, whose name lives in a great text of surgery, is said to have learned from Divodasa Dhanvantari, king of Kashi."
+  },
+  {
+   "head": "Alongside your treatment",
+   "text": "Chant for yourself or for someone who is unwell. This is a prayer to go with your doctor's care, not in place of it."
+  }
+ ],
+ "short_story": "Someone at home unwell?|Pray to the healer of the gods",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 6.2,
+ "manual_takes": [
+  [
+   26.7,
+   33.2
+  ],
+  [
+   58.87,
+   64.82
+  ],
+  [
+   64.84,
+   71.0
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}

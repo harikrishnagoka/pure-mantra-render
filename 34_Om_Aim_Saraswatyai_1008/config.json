@@ -1,0 +1,87 @@
+{
+ "count": 1008,
+ "takes": 4,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "ॐ ऐं सरस्वत्यै नमः",
+ "mantra_te": "ఓం ఐం సరస్వత్యై నమః",
+ "mantra_tr": "Om Aim Saraswatyai Namah",
+ "title_tr": "Om Aim Saraswatyai Namah",
+ "meaning": "Om, with the seed sound Aim, I bow to Saraswati",
+ "badge": "SARASWATI MANTRA • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "saraswati_1.jpg",
+  "saraswati_2.jpg",
+  "saraswati_3.jpg",
+  "saraswati_4.jpg",
+  "saraswati_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Om_Aim_Saraswatyai_Namah_1008_Times",
+ "outro_title": "Jai Maa Saraswati",
+ "short_image": "saraswati_1s.jpg",
+ "short_focus": 0.76,
+ "thumb_shift": 60,
+ "thumb_dev": "ॐ ऐं सरस्वत्यै नमः",
+ "work_dir": "C:/PM_work/34_Om_Aim_Saraswatyai_1008",
+ "benefits": [
+  "Memory & study",
+  "Focus before exams",
+  "Clear speech",
+  "Music & arts"
+ ],
+ "thumb_benefits": [
+  "MEMORY",
+  "FOCUS",
+  "EXAMS"
+ ],
+ "story": [
+  {
+   "head": "Aim: the seed of speech",
+   "text": "Aim is the bija of Saraswati, linked with speech and learning. The mantra is simply a bow to her."
+  },
+  {
+   "head": "First a mighty river",
+   "text": "In the Rig Veda, Saraswati is a great river. Flowing water became the picture of flowing words and thought."
+  },
+  {
+   "head": "Veena, book and beads",
+   "text": "She holds a veena for the arts, a book for knowledge and prayer beads for steady practice. Learning needs all three."
+  },
+  {
+   "head": "The swan that chooses",
+   "text": "Her swan is said to separate milk from water. It stands for viveka, the skill of keeping what is true and useful."
+  },
+  {
+   "head": "While you study",
+   "text": "Play it softly at your desk before board exams. Chant a few rounds, then read one page with full attention."
+  }
+ ],
+ "short_story": "Forgetting what you study?|Sit with Saraswati",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 5.68,
+ "manual_takes": [
+  [
+   22.72,
+   28.52
+  ],
+  [
+   28.56,
+   34.21
+  ],
+  [
+   34.25,
+   40.06
+  ],
+  [
+   40.1,
+   45.57
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}

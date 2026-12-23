@@ -1,0 +1,83 @@
+{
+ "count": 1008,
+ "takes": 3,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "पत्नीं मनोरमां देहि मनोवृत्तानुसारिणीम्\nतारिणीं दुर्गसंसारसागरस्य कुलोद्भवाम्",
+ "mantra_te": "పత్నీం మనోరమాం దేహి మనోవృత్తానుసారిణీం\nతారిణీం దుర్గసంసారసాగరస్య కులోద్భవాం",
+ "mantra_tr": "Patnim Manoramam Dehi Manovrittanusarinim\nTarinim Durga Samsara Sagarasya Kulodbhavam",
+ "title_tr": "Patnim Manoramam Dehi",
+ "meaning": "Grant me a wife who gladdens the heart, in tune with my mind, who helps cross life's hard ocean",
+ "badge": "MARRIAGE PRAYER • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "patnim_1.jpg",
+  "patnim_2.jpg",
+  "patnim_3.jpg",
+  "patnim_4.jpg",
+  "patnim_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Patnim_Manoramam_Dehi_1008_Times",
+ "outro_title": "Uma Maheshwara",
+ "short_image": "patnim_1s.jpg",
+ "short_focus": 0.76,
+ "thumb_shift": 60,
+ "thumb_dev": "पत्नीं मनोरमां देहि",
+ "work_dir": "C:/PM_work/36_Patnim_Manoramam_1008",
+ "benefits": [
+  "A good marriage",
+  "A kind life partner",
+  "Harmony of two minds",
+  "Parents praying for a son"
+ ],
+ "thumb_benefits": [
+  "MARRIAGE",
+  "PARTNER",
+  "HARMONY"
+ ],
+ "story": [
+  {
+   "head": "From the Argala Stotram",
+   "text": "This verse comes from the Argala Stotram, a hymn to the Devi recited before the Durga Saptashati."
+  },
+  {
+   "head": "One who gladdens the heart",
+   "text": "Manoramam is one who delights the mind, and manovrittanusarinim is one in tune with it: two people who understand each other."
+  },
+  {
+   "head": "Across the hard ocean",
+   "text": "Tarinim means one who carries you across. The verse sees a wife as a companion who helps cross the ocean of life."
+  },
+  {
+   "head": "Parvati's patience",
+   "text": "Parvati won Shiva through long and steady tapas. Their marriage is remembered as a union of equals, Ardhanarishvara."
+  },
+  {
+   "head": "Chanted for a son's marriage",
+   "text": "Parents and young men chant it for a good match. Pray for a kind partner, and pray to become one yourself."
+  }
+ ],
+ "short_story": "Praying for a good match?|A verse from the Argala Stotram",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 13.03,
+ "manual_takes": [
+  [
+   8.4,
+   21.65
+  ],
+  [
+   35.05,
+   48.33
+  ],
+  [
+   74.88,
+   87.43
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}

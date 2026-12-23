@@ -1,0 +1,84 @@
+{
+ "count": 1008,
+ "takes": 4,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "दुर्गे स्मृता हरसि भीतिमशेषजन्तोः स्वस्थैः स्मृता मतिमतीव शुभां ददासि\nदारिद्र्यदुःखभयहारिणि का त्वदन्या सर्वोपकारकरणाय सदार्द्रचित्ता",
+ "mantra_te": "దుర్గే స్మృతా హరసి భీతిమశేషజంతోః స్వస్థైః స్మృతా మతిమతీవ శుభాం దదాసి\nదారిద్ర్యదుఃఖభయహారిణి కా త్వదన్యా సర్వోపకారకరణాయ సదార్ద్రచిత్తా",
+ "mantra_tr": "Durge Smrita Harasi Bhitim Ashesha Jantoh Svasthaih Smrita Matim Ativa Shubham Dadasi\nDaridrya Duhkha Bhaya Harini Ka Tvadanya Sarvopakara Karanaya Sadardra Chitta",
+ "title_tr": "Durge Smrita Harasi",
+ "meaning": "O Durga, remembered, you remove fear and give a clear mind; whose heart but yours is always ready to help?",
+ "badge": "DURGA PRAYER • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "durge_1.jpg",
+  "durge_2.jpg",
+  "durge_3.jpg",
+  "durge_4.jpg",
+  "durge_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Durge_Smrita_Harasi_1008_Times",
+ "outro_title": "Jai Maa Durga",
+ "short_image": "durge_1s.jpg",
+ "short_focus": 0.76,
+ "thumb_shift": 60,
+ "thumb_dev": "दुर्गे स्मृता हरसि",
+ "work_dir": "C:/PM_work/25_Durge_Smrita_1008",
+ "benefits": [
+  "Courage in a job search",
+  "Relief from fear & sorrow",
+  "Money worries at home",
+  "A clear, steady mind"
+ ],
+ "thumb_benefits": [
+  "COURAGE",
+  "CLEAR MIND",
+  "HOPE"
+ ],
+ "story": [
+  {
+   "head": "The gods' own hymn",
+   "text": "This verse is from chapter 4 of the Devi Mahatmya, sung by Indra and the gods after the Devi defeated the buffalo demon Mahishasura."
+  },
+  {
+   "head": "Fear goes first",
+   "text": "Durge smrita harasi bhitim: O Durga, when you are remembered, you take away the fear of every living being."
+  },
+  {
+   "head": "Then a clear mind",
+   "text": "Svasthaih smrita: remembered by those who are steady, you give a very auspicious mind. First calm, then clear thinking."
+  },
+  {
+   "head": "Poverty, sorrow and fear",
+   "text": "Daridrya duhkha bhaya harini: remover of want, sorrow and fear. These are the very worries of a person looking for work."
+  },
+  {
+   "head": "A heart that melts",
+   "text": "Sadardra chitta means a heart that is always soft with kindness. Light a lamp, chant, and take the next step in your search."
+  }
+ ],
+ "short_story": "Still looking for a job?|A prayer to Durga for courage",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 8.37,
+ "manual_takes": [
+  [
+   4.15,
+   12.23
+  ],
+  [
+   16.25,
+   25.04
+  ],
+  [
+   40.18,
+   48.16
+  ],
+  [
+   52.28,
+   60.92
+  ]
+ ]
+}

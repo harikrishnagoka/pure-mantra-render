@@ -1,0 +1,79 @@
+{
+ "count": 1008,
+ "takes": 2,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम्\nवातात्मजं वानरयूथमुख्यं श्रीरामदूतं शिरसा नमामि",
+ "mantra_te": "మనోజవం మారుతతుల్యవేగం జితేంద్రియం బుద్ధిమతాం వరిష్ఠం\nవాతాత్మజం వానరయూథముఖ్యం శ్రీరామదూతం శిరసా నమామి",
+ "mantra_tr": "Manojavam Maruta Tulya Vegam Jitendriyam Buddhimatam Varishtham\nVatatmajam Vanara Yutha Mukhyam Sri Rama Dutam Shirasa Namami",
+ "title_tr": "Manojavam Maruta Tulya Vegam",
+ "meaning": "I bow to Hanuman, Rama's messenger, swift as mind and wind, master of his senses, foremost of the wise",
+ "badge": "HANUMAN PRAYER • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "manojavam_1.jpg",
+  "manojavam_2.jpg",
+  "manojavam_3.jpg",
+  "manojavam_4.jpg",
+  "manojavam_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Manojavam_Marutatulyavegam_1008_Times",
+ "outro_title": "Jai Shri Ram",
+ "short_image": "manojavam_1s.jpg",
+ "short_focus": 0.76,
+ "thumb_shift": 60,
+ "thumb_dev": "मनोजवं मारुततुल्यवेगं",
+ "work_dir": "C:/PM_work/26_Manojavam_1008",
+ "benefits": [
+  "Strength for the day",
+  "Focus & self-control",
+  "Courage in hard tasks",
+  "Quick, clear thinking"
+ ],
+ "thumb_benefits": [
+  "STRENGTH",
+  "FOCUS",
+  "COURAGE"
+ ],
+ "story": [
+  {
+   "head": "Swift as the mind",
+   "text": "Manojavam means as fast as thought, and maruta tulya vegam means with the speed of the wind: Hanuman is the son of Vayu, the wind god."
+  },
+  {
+   "head": "Speed with control",
+   "text": "Jitendriyam means one who has mastered the senses. Hanuman's strength is great because his mind is disciplined."
+  },
+  {
+   "head": "He had forgotten his power",
+   "text": "On the seashore the vanaras lost heart before the ocean. Old Jambavan reminded Hanuman who he was, and he grew vast and ready."
+  },
+  {
+   "head": "The message delivered",
+   "text": "He crossed the sea, found Sita in the Ashoka grove and gave her Rama's ring. That is why he is Sri Rama duta, Rama's messenger."
+  },
+  {
+   "head": "Before the working day",
+   "text": "Devotees chant this on Tuesdays and Saturdays. Bow your head, remember your own strength, and begin the task in front of you."
+  }
+ ],
+ "short_story": "Tired before work begins?|Remember your own strength",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 13.51,
+ "manual_takes": [
+  [
+   7.0,
+   20.55
+  ],
+  [
+   47.2,
+   60.68
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}

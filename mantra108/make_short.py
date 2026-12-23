@@ -26,37 +26,56 @@ def ct(d, y, t, f, fill, sw=4):
         f = ImageFont.truetype(f.path, int(f.size * (W - 70) / w), layout_engine=ImageFont.Layout.RAQM)
     d.text(((W - d.textlength(t, font=f)) / 2, y), t, font=f, fill=fill, stroke_width=sw, stroke_fill=(20, 8, 0))
 
+SAFE_L, SAFE_R, SAFE_B = 60, 880, 1420   # YouTube Shorts: buttons cover x > 880 from y 1020 down, title/channel cover y > 1420
+def fit(d, lines, f, width):             # one size for all lines so a verse reads as one block
+    w = max(d.textlength(t, font=f) for t in lines)
+    return f if w <= width else ImageFont.truetype(f.path, int(f.size * width / w), layout_engine=ImageFont.Layout.RAQM)
+def halves(d, txt, f):                   # split a verse line at the word break nearest its middle
+    ws = txt.split()
+    if len(ws) < 2: return [txt]
+    i = min(range(1, len(ws)), key=lambda n: abs(d.textlength(" ".join(ws[:n]), font=f) - d.textlength(" ".join(ws[n:]), font=f)))
+    return [" ".join(ws[:i]), " ".join(ws[i:])]
+def block(d, y, lines, f, fill, lh, sw=4):
+    f = fit(d, lines, f, SAFE_R - SAFE_L)
+    for t in lines: d.text((SAFE_L, y), t, font=f, fill=fill, stroke_width=sw, stroke_fill=(20, 8, 0)); y += int(f.size * lh)
+    return y
+
 def frame(k, card=False):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     g = Image.new("L", (1, H))
     for y in range(H):
-        g.putpixel((0, y), int(max(max(0, (y - 1150) / 770), max(0, (420 - y) / 420)) * 210))
+        g.putpixel((0, y), int(max(min(1, max(0, (y - 700) / 330)), max(0, (440 - y) / 440)) * 215))
     im.paste((10, 4, 0, 255), (0, 0), g.resize((W, H)))
     d = ImageDraw.Draw(im)
     hook = cfg.get("short_story") or cfg.get("short_hook", "Chant with me")
-    hl = [l for l in hook.replace("🙏", "").strip().split("|")]          # "|" splits a long story line in two
-    for j, t in enumerate(hl[:2]): ct(d, 110 + 82 * j, t.strip(), F("Montserrat-Bold.ttf", 62), CREAM, 5)
-    ct(d, 110 + 82 * min(2, len(hl)) + 12, cfg.get("title_tr", cfg["mantra_tr"]).upper(), F("Cinzel.ttf", 56), GOLD, 4)
-    if card:
-        ct(d, 1250, f"Full {NC} chants", F("Montserrat-Bold.ttf", 84), GOLD, 5)
-        ct(d, 1360, "with counter on the channel", F("Montserrat-SemiBold.ttf", 52), CREAM, 4)
-        ct(d, 1460, "▶  Watch on Pure Mantra", F("Montserrat-Bold.ttf", 56), SAFF, 4)
+    hl = [l.strip() for l in hook.replace("🙏", "").strip().split("|")][:2]     # "|" splits a long story line in two
+    fh = fit(d, hl, F("Montserrat-Bold.ttf", 66), W - 160)
+    for j, t in enumerate(hl): ct(d, 112 + 84 * j, t, fh, CREAM, 5)
+    ct(d, 112 + 84 * len(hl) + 12, cfg.get("title_tr", cfg["mantra_tr"]).upper(), fit(d, [cfg.get("title_tr", cfg["mantra_tr"]).upper()], F("Montserrat-Bold.ttf", 48), W - 160), GOLD, 5)
+    # counter row, then the mantra, all inside the safe area
+    r = 66; cx, cy = SAFE_L + r + 8, 900
+    d.ellipse([cx - r - 8, cy - r - 8, cx + r + 8, cy + r + 8], fill=(15, 6, 0, 190))
+    d.arc([cx - r, cy - r, cx + r, cy + r], 0, 360, fill=(255, 255, 255, 70), width=9)
+    if k: d.arc([cx - r, cy - r, cx + r, cy + r], -90, -90 + max(4, 360 * k / NC), fill=SAFF + (255,), width=9)
+    fn = F("Montserrat-Bold.ttf", 72); d.text((cx - d.textlength(str(k), font=fn) / 2, cy - 46), str(k), font=fn, fill=CREAM)
+    d.text((cx + r + 32, cy - 48), f"of {NC} chants", font=F("Montserrat-Bold.ttf", 44), fill=GOLD, stroke_width=3, stroke_fill=(20, 8, 0))
+    d.text((cx + r + 32, cy + 8), "Full video on Pure Mantra", font=F("Montserrat-SemiBold.ttf", 34), fill=CREAM, stroke_width=3, stroke_fill=(20, 8, 0))
+    fd, ft = F("DevanagariBold.ttf", 104), F("", 60, TE); y = 990
+    two = cfg["mantra_dev"].split("\n")[:2]; tel = cfg["mantra_te"].split("\n")[:2]
+    if len(two) == 2 and max(d.textlength(t, font=F("DevanagariBold.ttf", 64)) for t in two) > SAFE_R - SAFE_L:   # long verse: four short lines each
+        y = block(d, y, sum((halves(d, t, fd) for t in two), []), F("DevanagariBold.ttf", 45), GOLD, 1.24)
+        y = block(d, y + 4, sum((halves(d, t, ft) for t in tel), []), F("", 35, TE), (255, 228, 170), 1.32, 3)
     else:
-        cx, cy, r = W // 2, 1290, 120
-        d.ellipse([cx - r - 14, cy - r - 14, cx + r + 14, cy + r + 14], fill=(15, 6, 0, 170))
-        d.arc([cx - r, cy - r, cx + r, cy + r], 0, 360, fill=(255, 255, 255, 60), width=13)
-        if k: d.arc([cx - r, cy - r, cx + r, cy + r], -90, -90 + 360 * k / NC, fill=SAFF + (255,), width=13)
-        fn = F("Montserrat-Bold.ttf", 110); s = str(k)
-        d.text((cx - d.textlength(s, font=fn) / 2, cy - 84), s, font=fn, fill=CREAM)
-        fo = F("Montserrat-SemiBold.ttf", 28); d.text((cx - d.textlength(f"of {NC}", font=fo) / 2, cy + 36), f"of {NC}", font=fo, fill=GOLD)
-        if "\n" in cfg["mantra_dev"]:  # two-line verse
-            for i, t in enumerate(cfg["mantra_dev"].split("\n")[:2]): ct(d, 1446 + 78 * i, t, F("DevanagariBold.ttf", 62), GOLD, 5)
-            for i, t in enumerate(cfg["mantra_te"].split("\n")[:2]): ct(d, 1612 + 62 * i, t, F("", 42, TE), (255, 228, 170))
-        else:
-            ct(d, 1460, cfg["mantra_dev"], F("DevanagariBold.ttf", 104), GOLD, 5)
-            ct(d, 1610, cfg["mantra_te"], F("", 60, TE), (255, 228, 170))
-        ct(d, 1740, cfg["meaning"], F("Montserrat-SemiBold.ttf", 30), (230, 210, 175), 2)
-        ct(d, 1800, f"Full {NC} with counter  ▶  Pure Mantra", F("Montserrat-Bold.ttf", 38), SAFF, 3)
+        n2 = len(two) == 2
+        y = block(d, y, two, F("DevanagariBold.ttf", 78) if n2 else fd, GOLD, 1.24 if n2 else 1.34, 5)
+        y = block(d, y, tel, F("", 48, TE) if n2 else ft, (255, 228, 170), 1.4)
+        ws, cur, rows, fm = cfg["meaning"].split(), "", [], F("Montserrat-SemiBold.ttf", 34)
+        for w_ in ws:
+            t = (cur + " " + w_).strip()
+            if d.textlength(t, font=fm) <= SAFE_R - SAFE_L: cur = t
+            else: rows.append(cur); cur = w_
+        y = block(d, y + 10, (rows + [cur])[:3], fm, (235, 218, 188), 1.25, 3)
+    if y > SAFE_B: sys.exit(f"Short text runs to y {y}, below the safe line {SAFE_B}")
     return im
 
 ents = []
@@ -69,7 +88,8 @@ with open(WORK / "short.ffconcat", "w", encoding="utf-8") as f:
         f.write(f"file '{p.as_posix()}'\nduration {e - s:.3f}\n")
     f.write(f"file '{ents[-1][0].as_posix()}'\n")
 img = (VD / cfg["images_dir"]) / cfg.get("short_image", cfg["images"][0])
-vf = (f"[0:v]scale=-2:{int(H * 1.08)},crop={W}:{H}:x='(iw-{W})/2+40*sin(t/6)':y='(ih-{H})/2',fps=30,format=yuv420p[bg];"
+FX = float(cfg.get("short_focus", 0.5))      # where the main figure stands in the picture (0 left ... 1 right)
+vf = (f"[0:v]scale=-2:{int(H * 1.08)},crop={W}:{H}:x='min(iw-{W},max(0,iw*{FX}-{W}/2+40*sin(t/6)))':y='(ih-{H})/2',fps=30,format=yuv420p[bg];"
       f"[1:v]format=rgba[ov];[bg][ov]overlay=0:0:format=auto,format=yuv420p[v];"
       f"[2:a]atrim={T0:.3f}:{END:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={TOTAL - 0.08:.3f}:d=0.08[a]")
 out = OUT / f"{cfg['out_name']}_short.mp4"

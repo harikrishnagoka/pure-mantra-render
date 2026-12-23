@@ -1,0 +1,87 @@
+{
+ "count": 1008,
+ "takes": 4,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "कुबेराय वैश्रवणाय\nमहाराजाय नमः",
+ "mantra_te": "కుబేరాయ వైశ్రవణాయ\nమహారాజాయ నమః",
+ "mantra_tr": "Kuberaya Vaishravanaya\nMaharajaya Namah",
+ "title_tr": "Kuberaya Vaishravanaya",
+ "meaning": "Salutations to Kubera, son of Vishravas, the great king",
+ "badge": "VEDIC KUBERA PRAYER • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "kubera_1.jpg",
+  "kubera_2.jpg",
+  "kubera_3.jpg",
+  "kubera_4.jpg",
+  "kubera_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Kuberaya_Vaishravanaya_1008_Times",
+ "outro_title": "Om Kuberaya Namah",
+ "short_image": "kubera_1s.jpg",
+ "short_focus": 0.76,
+ "thumb_shift": 60,
+ "thumb_dev": "कुबेराय वैश्रवणाय",
+ "work_dir": "C:/PM_work/38_Kuberaya_Vaishravanaya_1008",
+ "benefits": [
+  "Business owners",
+  "Steady income",
+  "Careful use of money",
+  "Prosperity at home"
+ ],
+ "thumb_benefits": [
+  "BUSINESS",
+  "WEALTH",
+  "STABILITY"
+ ],
+ "story": [
+  {
+   "head": "Heard after every puja",
+   "text": "These words close the Rajadhirajaya prayer that priests chant with the Mantrapushpam, when flowers are offered at the end of puja."
+  },
+  {
+   "head": "King of kings",
+   "text": "The prayer calls Kubera rajadhiraja, king of kings. Vaishravana means the son of the sage Vishravas."
+  },
+  {
+   "head": "Guardian of the north",
+   "text": "Kubera is the guardian of the northern direction, lord of the yakshas and keeper of treasure in the city of Alaka."
+  },
+  {
+   "head": "The loan to Venkateswara",
+   "text": "Temple legend says Kubera lent Lord Venkateswara the money for his wedding to Padmavati, a debt devotees still help repay."
+  },
+  {
+   "head": "Keeper, not spender",
+   "text": "Kubera guards wealth. Chant on a Thursday before opening accounts, and pray for honest income and wise use of it."
+  }
+ ],
+ "short_story": "Run a business?|The Kubera prayer from the Veda",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 4.22,
+ "manual_takes": [
+  [
+   21.55,
+   25.9
+  ],
+  [
+   25.94,
+   30.37
+  ],
+  [
+   30.43,
+   34.18
+  ],
+  [
+   38.03,
+   42.37
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}

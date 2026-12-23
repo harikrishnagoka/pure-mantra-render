@@ -1,0 +1,79 @@
+{
+ "count": 1008,
+ "takes": 2,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "रामस्कन्धं हनुमन्तं वैनतेयं वृकोदरम्\nशयने यः स्मरेन्नित्यं दुःस्वप्नस्तस्य नश्यति",
+ "mantra_te": "రామస్కంధం హనుమంతం వైనతేయం వృకోదరం\nశయనే యః స్మరేన్నిత్యం దుఃస్వప్నస్తస్య నశ్యతి",
+ "mantra_tr": "Ramaskandham Hanumantam Vainateyam Vrikodaram\nShayane Yah Smaren Nityam Duhsvapnas Tasya Nashyati",
+ "title_tr": "Ramaskandham Hanumantam",
+ "meaning": "Whoever remembers Rama, Skanda, Hanuman, Garuda and Bhima at bedtime is free of bad dreams",
+ "badge": "BEDTIME PRAYER • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "ramask_1.jpg",
+  "ramask_2.jpg",
+  "ramask_3.jpg",
+  "ramask_4.jpg",
+  "ramask_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Ramaskandham_Hanumantam_1008_Times",
+ "outro_title": "Sleep Peacefully",
+ "short_image": "ramask_1s.jpg",
+ "short_focus": 0.76,
+ "thumb_shift": 60,
+ "thumb_dev": "रामस्कन्धं हनुमन्तं",
+ "work_dir": "C:/PM_work/28_Ramaskandham_1008",
+ "benefits": [
+  "Peaceful sleep",
+  "Freedom from bad dreams",
+  "Children's bedtime",
+  "A quiet mind at night"
+ ],
+ "thumb_benefits": [
+  "SLEEP",
+  "NO BAD DREAMS",
+  "CALM"
+ ],
+ "story": [
+  {
+   "head": "Five guardians",
+   "text": "The verse names five protectors to remember at bedtime: Rama, Skanda, Hanuman, Garuda and Bhima."
+  },
+  {
+   "head": "Rama and Hanuman",
+   "text": "Rama gives shelter to all who come to him, and Hanuman stands guard wherever Rama's name is spoken."
+  },
+  {
+   "head": "Garuda and Skanda",
+   "text": "Vainateya is Garuda, son of Vinata, the great eagle who carries Vishnu. Skanda is the young general of the gods."
+  },
+  {
+   "head": "Bhima the mighty",
+   "text": "Vrikodara is Bhima, the strongest of the Pandavas, who stayed awake to guard his sleeping mother and brothers in the forest."
+  },
+  {
+   "head": "A prayer for the pillow",
+   "text": "Grandmothers teach this verse to children who fear the dark. Dim the lights, lie down, and let the words carry you to sleep."
+  }
+ ],
+ "short_story": "Bad dreams at night?|Remember these 5 guardians",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 11.06,
+ "manual_takes": [
+  [
+   11.7,
+   23.1
+  ],
+  [
+   23.14,
+   33.85
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}

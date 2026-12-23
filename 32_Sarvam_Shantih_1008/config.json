@@ -1,0 +1,83 @@
+{
+ "count": 1008,
+ "takes": 3,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "सर्वं शान्तिः शान्तिरेव शान्तिः\nसा मा शान्तिरेधि",
+ "mantra_te": "సర్వం శాంతిః శాంతిరేవ శాంతిః\nసా మా శాంతిరేధి",
+ "mantra_tr": "Sarvam Shantih Shantir Eva Shantih\nSa Ma Shantir Edhi",
+ "title_tr": "Sarvam Shantih",
+ "meaning": "May all be peace, only peace; may that peace come to me",
+ "badge": "VEDIC PEACE PRAYER • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "shanti_1.jpg",
+  "shanti_2.jpg",
+  "shanti_3.jpg",
+  "shanti_4.jpg",
+  "shanti_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Sarvam_Shantih_1008_Times",
+ "outro_title": "May You Be at Peace",
+ "short_image": "shanti_1s.jpg",
+ "short_focus": 0.76,
+ "thumb_shift": 60,
+ "thumb_dev": "सर्वं शान्तिः",
+ "work_dir": "C:/PM_work/32_Sarvam_Shantih_1008",
+ "benefits": [
+  "Peace of mind",
+  "A calm start to the year",
+  "Worry & restlessness",
+  "Peace at home"
+ ],
+ "thumb_benefits": [
+  "PEACE",
+  "CALM",
+  "NEW YEAR"
+ ],
+ "story": [
+  {
+   "head": "Peace in the sky",
+   "text": "The full verse begins: dyauh shantih, may there be peace in the heavens and in the wide space between."
+  },
+  {
+   "head": "Peace on the earth",
+   "text": "Prithivi shantih, apah shantih: may there be peace on the earth and peace in the waters."
+  },
+  {
+   "head": "Peace in the plants",
+   "text": "Oshadhayah shantih, vanaspatayah shantih: peace in the healing herbs and peace in the great trees."
+  },
+  {
+   "head": "Only peace",
+   "text": "Then come the words you hear now: may everything be peace, only peace. Nothing and no one is left out."
+  },
+  {
+   "head": "May that peace come to me",
+   "text": "Sa ma shantir edhi. After wishing peace for the whole world, the prayer asks for it in one's own heart. Begin the year here."
+  }
+ ],
+ "short_story": "Start the new year|with peace, not worry",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 6.41,
+ "manual_takes": [
+  [
+   25.52,
+   31.6
+  ],
+  [
+   31.64,
+   38.24
+  ],
+  [
+   104.87,
+   111.43
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "count": 1008,
+ "takes": 3,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "उपैतु मां देवसखः कीर्तिश्च मणिना सह\nप्रादुर्भूतोऽस्मि राष्ट्रेऽस्मिन् कीर्तिमृद्धिं ददातु मे",
+ "mantra_te": "ఉపైతు మాం దేవసఖః కీర్తిశ్చ మణినా సహ\nప్రాదుర్భూతోఽస్మి రాష్ట్రేఽస్మిన్ కీర్తిమృద్ధిం దదాతు మే",
+ "mantra_tr": "Upaitu Mam Deva Sakhah Kirtish Cha Manina Saha\nPradurbhutosmi Rashtresmin Kirtim Riddhim Dadatu Me",
+ "title_tr": "Upaitu Mam Devasakhah",
+ "meaning": "May the friend of the gods come to me with fame and jewels; may he grant me renown and prosperity",
+ "badge": "SRI SUKTAM VERSE • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "upaitu_1.jpg",
+  "upaitu_2.jpg",
+  "upaitu_3.jpg",
+  "upaitu_4.jpg",
+  "upaitu_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Upaitu_Mam_Devasakhah_1008_Times",
+ "outro_title": "Sri Mahalakshmyai Namah",
+ "short_image": "upaitu_1s.jpg",
+ "short_focus": 0.76,
+ "thumb_shift": 60,
+ "thumb_dev": "उपैतु मां देवसखः",
+ "work_dir": "C:/PM_work/31_Upaitu_Mam_Sri_Suktam_1008",
+ "benefits": [
+  "A growing business",
+  "A good name & trust",
+  "Prosperity at home",
+  "A new year's start"
+ ],
+ "thumb_benefits": [
+  "BUSINESS",
+  "GOOD NAME",
+  "GROWTH"
+ ],
+ "story": [
+  {
+   "head": "A verse of Sri Suktam",
+   "text": "This is the seventh verse of Sri Suktam, the Vedic hymn to Sri, the goddess of beauty, plenty and good fortune."
+  },
+  {
+   "head": "The friend of the gods",
+   "text": "Deva sakha means friend of the gods. Many commentators take him to be Kubera, keeper of wealth, arriving with fame and jewels."
+  },
+  {
+   "head": "Fame before riches",
+   "text": "The verse asks for kirti, a good name, along with riddhi, growth. For any shop or company, trust is the first capital."
+  },
+  {
+   "head": "Born in this land",
+   "text": "Pradurbhuto'smi rashtre'smin: I have been born in this land. The prayer is to prosper here, among one's own people."
+  },
+  {
+   "head": "The last day of the year",
+   "text": "Close the old account book, light a lamp to Lakshmi, and pray for a new year of honest work and steady growth."
+  }
+ ],
+ "short_story": "A new year for your business|begins with a good name",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 9.2,
+ "manual_takes": [
+  [
+   38.31,
+   47.27
+  ],
+  [
+   72.02,
+   81.27
+  ],
+  [
+   86.25,
+   95.64
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "count": 1008,
+ "takes": 3,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "सर्वाबाधाप्रशमनं त्रैलोक्यस्याखिलेश्वरि\nएवमेव त्वया कार्यमस्मद्वैरिविनाशनम्",
+ "mantra_te": "సర్వాబాధాప్రశమనం త్రైలోక్యస్యాఖిలేశ్వరి\nఏవమేవ త్వయా కార్యమస్మద్వైరివినాశనం",
+ "mantra_tr": "Sarvabadha Prashamanam Trailokyasyakhileshvari\nEvam Eva Tvaya Karyam Asmad Vairi Vinashanam",
+ "title_tr": "Sarvabadha Prashamanam",
+ "meaning": "Queen of the three worlds, calm every trouble, and so remove what stands against us",
+ "badge": "PEACE IN DISPUTES • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "prash_1.jpg",
+  "prash_2.jpg",
+  "prash_3.jpg",
+  "prash_4.jpg",
+  "prash_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Sarvabadha_Prashamanam_1008_Times",
+ "outro_title": "Jai Jagadamba",
+ "short_image": "prash_1s.jpg",
+ "short_focus": 0.76,
+ "thumb_shift": 60,
+ "thumb_dev": "सर्वाबाधाप्रशमनं",
+ "work_dir": "C:/PM_work/39_Sarvabadha_Prashamanam_1008",
+ "benefits": [
+  "Peace in disputes",
+  "Strength in legal matters",
+  "Calm in family quarrels",
+  "Patience to do right"
+ ],
+ "thumb_benefits": [
+  "DISPUTES",
+  "PEACE",
+  "STRENGTH"
+ ],
+ "story": [
+  {
+   "head": "The gods ask for a boon",
+   "text": "In chapter 11 of the Devi Mahatmya, Agni and the gods praise the Devi, and she offers them a boon for the good of the world."
+  },
+  {
+   "head": "What they asked for",
+   "text": "They did not ask for riches. They asked her to calm every trouble of the three worlds, again and again."
+  },
+  {
+   "head": "Queen of the three worlds",
+   "text": "Trailokyasya akhileshvari: ruler of all three worlds. No court, office or quarrel is outside her sight."
+  },
+  {
+   "head": "What is the real enemy?",
+   "text": "Vairi means enemy. Many teachers read it inwardly too: anger, hatred and fear are the foes that do us the most harm."
+  },
+  {
+   "head": "For peace, not against anyone",
+   "text": "Chant it before a hearing or a hard family talk. Pray for truth, patience and a fair end for everyone."
+  }
+ ],
+ "short_story": "Stuck in a dispute?|Pray for peace, not revenge",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 7.95,
+ "manual_takes": [
+  [
+   16.03,
+   23.95
+  ],
+  [
+   23.99,
+   32.22
+  ],
+  [
+   32.35,
+   40.05
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}

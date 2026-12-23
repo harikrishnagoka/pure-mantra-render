@@ -1,0 +1,84 @@
+{
+ "count": 1008,
+ "takes": 4,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "ॐ दुं दुर्गायै नमः",
+ "mantra_te": "ఓం దుం దుర్గాయై నమః",
+ "mantra_tr": "Om Dum Durgayai Namah",
+ "title_tr": "Om Dum Durgayai Namah",
+ "meaning": "Om, with the seed sound Dum, I bow to Durga",
+ "badge": "DURGA BEEJ MANTRA • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "dum_1.jpg",
+  "dum_2.jpg",
+  "dum_3.jpg",
+  "dum_4.jpg",
+  "dum_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Om_Dum_Durgayai_Namah_1008_Times",
+ "outro_title": "Jai Durga Mata",
+ "short_image": "dum_1s.jpg",
+ "short_focus": 0.76,
+ "thumb_shift": 60,
+ "thumb_dev": "ॐ दुं दुर्गायै नमः",
+ "work_dir": "C:/PM_work/33_Om_Dum_Durgayai_1008",
+ "benefits": [
+  "Freedom from fear",
+  "Protection of the home",
+  "Inner strength",
+  "Courage to face trouble"
+ ],
+ "thumb_benefits": [
+  "PROTECTION",
+  "NO FEAR",
+  "STRENGTH"
+ ],
+ "story": [
+  {
+   "head": "Dum: the seed of Durga",
+   "text": "Dum is the bija, the seed sound, of Durga. Her name is understood as the fortress, and the one who carries us over hardship."
+  },
+  {
+   "head": "Born from gathered light",
+   "text": "In the Devi Mahatmya, light streamed from the faces of all the gods and joined together to become the Goddess."
+  },
+  {
+   "head": "A gift from every god",
+   "text": "Shiva gave a trident, Vishnu a discus, Indra a thunderbolt, and Himalaya gave her the lion. Many strengths became one."
+  },
+  {
+   "head": "The buffalo demon",
+   "text": "Mahishasura kept changing his shape: buffalo, lion, man, elephant. The Devi met every form and ended his terror."
+  },
+  {
+   "head": "When fear comes at night",
+   "text": "Fear also changes its shape. Sit straight, light a lamp, and repeat the name until your breath is steady again."
+  }
+ ],
+ "short_story": "When fear comes,|call her name",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 5.65,
+ "manual_takes": [
+  [
+   5.66,
+   11.24
+  ],
+  [
+   45.23,
+   50.86
+  ],
+  [
+   107.18,
+   112.97
+  ],
+  [
+   141.26,
+   146.87
+  ]
+ ]
+}
