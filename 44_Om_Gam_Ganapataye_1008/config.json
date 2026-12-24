@@ -1,0 +1,109 @@
+{
+ "count": 1008,
+ "takes": 4,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "ॐ गं गणपतये नमः",
+ "mantra_te": "ఓం గం గణపతయే నమః",
+ "mantra_tr": "Om Gam Ganapataye Namah",
+ "title_tr": "Om Gam Ganapataye Namah",
+ "meaning": "Om, with the seed sound Gam, I bow to Ganapati, lord of beginnings",
+ "badge": "GANESH MANTRA • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "gamganapati_1.jpg",
+  "gamganapati_2.jpg",
+  "gamganapati_3.jpg",
+  "gamganapati_4.jpg",
+  "gamganapati_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Om_Gam_Ganapataye_Namah_1008_Times",
+ "outro_title": "Ganapati Bappa Morya",
+ "short_image": "gamganapati_1s.jpg",
+ "short_focus": 0.5,
+ "thumb_shift": 60,
+ "thumb_dev": "ॐ गं गणपतये नमः",
+ "work_dir": "C:/PM_work/44_Om_Gam_Ganapataye_1008",
+ "benefits": [
+  "A good new year",
+  "New work & plans",
+  "Obstacles on the way",
+  "Success in studies"
+ ],
+ "thumb_benefits": [
+  "NEW YEAR",
+  "NEW START",
+  "SUCCESS"
+ ],
+ "story": [
+  {
+   "head": "How the mantra is built",
+   "text": "The Ganapati Atharvashirsha spells it out: first the sound G, then A, then the nasal M. Together they make Gam, his seed sound."
+  },
+  {
+   "head": "The scribe who never stopped",
+   "text": "Vyasa needed a writer for the Mahabharata. Ganesha agreed on one condition: the telling must not pause even once."
+  },
+  {
+   "head": "The broken tusk",
+   "text": "A popular telling says his pen broke midway, so Ganesha snapped off his own tusk and kept on writing. He finished what he began."
+  },
+  {
+   "head": "Big ears, small mouse",
+   "text": "Large ears to listen more, a small mouse to travel humbly, a sweet modak in hand for the joy at the end of the effort."
+  },
+  {
+   "head": "First of January, first mala",
+   "text": "Write down one thing you will finish this year. Then chant the first mala, and begin that very day."
+  }
+ ],
+ "short_story": "Starting 2027?|Begin with this sound: Gam",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 3.98,
+ "manual_takes": [
+  [
+   60.2,
+   64.18
+  ],
+  [
+   64.2,
+   68.18
+  ],
+  [
+   68.2,
+   72.18
+  ],
+  [
+   76.2,
+   80.18
+  ]
+ ],
+ "pan": [
+  [
+   120,
+   230
+  ],
+  [
+   130,
+   0
+  ],
+  [
+   130,
+   240
+  ],
+  [
+   130,
+   0
+  ],
+  [
+   150,
+   240
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}
