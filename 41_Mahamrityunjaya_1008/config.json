@@ -1,0 +1,109 @@
+{
+ "count": 1008,
+ "takes": 4,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्\nउर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय माऽमृतात्",
+ "mantra_te": "ఓం త్ర్యంబకం యజామహే సుగంధిం పుష్టివర్ధనం\nఉర్వారుకమివ బంధనాన్మృత్యోర్ముక్షీయ మాఽమృతాత్",
+ "mantra_tr": "Om Tryambakam Yajamahe Sugandhim Pushti Vardhanam\nUrvarukamiva Bandhanan Mrityor Mukshiya Maamritat",
+ "title_tr": "Mahamrityunjaya Mantra",
+ "meaning": "We worship the three-eyed one who nourishes all; may we be freed from death like a ripe fruit from its stem",
+ "badge": "MAHAMRITYUNJAYA • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "mrityunjaya_1.jpg",
+  "mrityunjaya_2.jpg",
+  "mrityunjaya_3.jpg",
+  "mrityunjaya_4.jpg",
+  "mrityunjaya_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Mahamrityunjaya_Mantra_1008_Times",
+ "outro_title": "Om Tryambakam Yajamahe",
+ "short_image": "mrityunjaya_1s.jpg",
+ "short_focus": 0.5,
+ "thumb_shift": 60,
+ "thumb_dev": "ॐ त्र्यम्बकं यजामहे",
+ "work_dir": "C:/PM_work/41_Mahamrityunjaya_1008",
+ "benefits": [
+  "Strength in illness",
+  "Courage in hard times",
+  "Prayer for long life",
+  "Peace for the family"
+ ],
+ "thumb_benefits": [
+  "STRENGTH",
+  "COURAGE",
+  "PEACE"
+ ],
+ "story": [
+  {
+   "head": "The three-eyed one",
+   "text": "Tryambakam means the one with three eyes. The verse is from the seventh book of the Rig Veda and is among its best-loved prayers."
+  },
+  {
+   "head": "A ripe fruit lets go",
+   "text": "Urvaruka is a kind of cucumber or gourd. When it is ripe, it leaves the stem by itself. The prayer asks for that same easy release."
+  },
+  {
+   "head": "The boy who held on",
+   "text": "Tradition tells of Markandeya, fated to die at sixteen. When Yama came, he held the Shiva linga, and Shiva himself stepped out to save him."
+  },
+  {
+   "head": "Freed from fear, not from life",
+   "text": "Maamritat: not from immortality. The verse asks to be loosened from death and its fear, and never cut off from what is deathless."
+  },
+  {
+   "head": "Beside a sickbed",
+   "text": "Families chant this for someone who is unwell. It is a prayer to say along with the treatment, never in place of it."
+  }
+ ],
+ "short_story": "Why does this mantra|talk about a cucumber?",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 12.02,
+ "manual_takes": [
+  [
+   13.4,
+   25.36
+  ],
+  [
+   25.83,
+   37.89
+  ],
+  [
+   45.03,
+   57.03
+  ],
+  [
+   57.52,
+   69.6
+  ]
+ ],
+ "pan": [
+  [
+   0,
+   130
+  ],
+  [
+   130,
+   0
+  ],
+  [
+   0,
+   130
+  ],
+  [
+   130,
+   0
+  ],
+  [
+   150,
+   240
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}
