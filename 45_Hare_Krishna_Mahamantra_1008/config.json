@@ -1,0 +1,109 @@
+{
+ "count": 1008,
+ "takes": 4,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे\nहरे राम हरे राम राम राम हरे हरे",
+ "mantra_te": "హరే కృష్ణ హరే కృష్ణ కృష్ణ కృష్ణ హరే హరే\nహరే రామ హరే రామ రామ రామ హరే హరే",
+ "mantra_tr": "Hare Krishna Hare Krishna Krishna Krishna Hare Hare\nHare Rama Hare Rama Rama Rama Hare Hare",
+ "title_tr": "Hare Krishna Maha Mantra",
+ "meaning": "O Hari, O Krishna, O Rama: sixteen names that call out to the Lord",
+ "badge": "MAHA MANTRA • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "harekrishna_1.jpg",
+  "harekrishna_2.jpg",
+  "harekrishna_3.jpg",
+  "harekrishna_4.jpg",
+  "harekrishna_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Hare_Krishna_Maha_Mantra_1008_Times",
+ "outro_title": "Hare Krishna",
+ "short_image": "harekrishna_1s.jpg",
+ "short_focus": 0.5,
+ "thumb_shift": 60,
+ "thumb_dev": "हरे कृष्ण हरे राम",
+ "work_dir": "C:/PM_work/45_Hare_Krishna_Mahamantra_1008",
+ "benefits": [
+  "Peace of mind",
+  "Joy & devotion",
+  "A steady daily habit",
+  "Calm before sleep"
+ ],
+ "thumb_benefits": [
+  "PEACE",
+  "JOY",
+  "DEVOTION"
+ ],
+ "story": [
+  {
+   "head": "Only three words",
+   "text": "The whole mantra is made of three names: Hare, Krishna and Rama. Said in pairs, they become sixteen."
+  },
+  {
+   "head": "Narada's question",
+   "text": "In the Kali Santarana Upanishad, the sage Narada asks Brahma how people can cross the troubled age of Kali. The answer is these names."
+  },
+  {
+   "head": "Singing in the streets",
+   "text": "About five hundred years ago, Chaitanya Mahaprabhu of Bengal took the names out of the temple and into the streets with drums and dance."
+  },
+  {
+   "head": "No fee and no gate",
+   "text": "The Upanishad says there is no rule of time or place for it. Anyone may say the names, anywhere, in any state."
+  },
+  {
+   "head": "One round a day",
+   "text": "Many devotees keep a string of 108 beads and finish a fixed number of rounds daily. Begin with one, and keep it."
+  }
+ ],
+ "short_story": "16 names, only 3 words|Can you count them?",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 13.17,
+ "manual_takes": [
+  [
+   13.52,
+   26.71
+  ],
+  [
+   26.75,
+   39.91
+  ],
+  [
+   53.35,
+   66.52
+  ],
+  [
+   66.55,
+   79.72
+  ]
+ ],
+ "pan": [
+  [
+   0,
+   130
+  ],
+  [
+   130,
+   0
+  ],
+  [
+   0,
+   130
+  ],
+  [
+   130,
+   0
+  ],
+  [
+   0,
+   130
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}
