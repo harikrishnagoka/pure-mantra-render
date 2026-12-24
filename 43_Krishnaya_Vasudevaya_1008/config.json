@@ -1,0 +1,109 @@
+{
+ "count": 1008,
+ "takes": 4,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "कृष्णाय वासुदेवाय हरये परमात्मने\nप्रणतक्लेशनाशाय गोविन्दाय नमो नमः",
+ "mantra_te": "కృష్ణాయ వాసుదేవాయ హరయే పరమాత్మనే\nప్రణతక్లేశనాశాయ గోవిందాయ నమో నమః",
+ "mantra_tr": "Krishnaya Vasudevaya Haraye Paramatmane\nPranata Klesha Nashaya Govindaya Namo Namah",
+ "title_tr": "Krishnaya Vasudevaya",
+ "meaning": "I bow again and again to Krishna, son of Vasudeva, Hari, the supreme self, Govinda who ends the troubles of those who bow",
+ "badge": "KRISHNA MANTRA • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "krishnaya_1.jpg",
+  "krishnaya_2.jpg",
+  "krishnaya_3.jpg",
+  "krishnaya_4.jpg",
+  "krishnaya_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Krishnaya_Vasudevaya_1008_Times",
+ "outro_title": "Govindaya Namo Namah",
+ "short_image": "krishnaya_1s.jpg",
+ "short_focus": 0.5,
+ "thumb_shift": 60,
+ "thumb_dev": "कृष्णाय वासुदेवाय",
+ "work_dir": "C:/PM_work/43_Krishnaya_Vasudevaya_1008",
+ "benefits": [
+  "Relief from troubles",
+  "Hope in hard days",
+  "Letting go of the old year",
+  "Peace at home"
+ ],
+ "thumb_benefits": [
+  "RELIEF",
+  "HOPE",
+  "PEACE"
+ ],
+ "story": [
+  {
+   "head": "A prayer from a prison",
+   "text": "In the Bhagavata Purana, King Jarasandha had locked thousands of kings inside a mountain fort. This is what they said when they were freed."
+  },
+  {
+   "head": "Bhima's long fight",
+   "text": "Krishna came with Bhima and Arjuna. Bhima wrestled Jarasandha for many days until Krishna showed him, with a split twig, how to win."
+  },
+  {
+   "head": "Thin, dusty and grateful",
+   "text": "The kings walked out weak and covered in dust. They saw Krishna at the gate, and the verse says their tiredness left them."
+  },
+  {
+   "head": "Klesha nashaya",
+   "text": "Pranata is one who bows, klesha is trouble, and nashaya is to the one who ends it. That is the heart of the verse."
+  },
+  {
+   "head": "The last night of the year",
+   "text": "Think of one worry you have carried all year. Bow, chant one mala, and leave it here before the new morning."
+  }
+ ],
+ "short_story": "Thousands of freed kings|said this prayer to Krishna",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 10.87,
+ "manual_takes": [
+  [
+   76.39,
+   87.35
+  ],
+  [
+   87.38,
+   98.35
+  ],
+  [
+   98.4,
+   109.1
+  ],
+  [
+   25.3,
+   36.15
+  ]
+ ],
+ "pan": [
+  [
+   110,
+   220
+  ],
+  [
+   130,
+   0
+  ],
+  [
+   0,
+   130
+  ],
+  [
+   130,
+   0
+  ],
+  [
+   60,
+   190
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}
