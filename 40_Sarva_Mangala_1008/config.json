@@ -1,0 +1,109 @@
+{
+ "count": 1008,
+ "takes": 4,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके\nशरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते",
+ "mantra_te": "సర్వమంగళమాంగల్యే శివే సర్వార్థసాధికే\nశరణ్యే త్ర్యంబకే గౌరి నారాయణి నమోఽస్తు తే",
+ "mantra_tr": "Sarva Mangala Mangalye Shive Sarvartha Sadhike\nSharanye Tryambake Gauri Narayani Namostu Te",
+ "title_tr": "Sarva Mangala Mangalye",
+ "meaning": "Auspiciousness of all that is auspicious, giver of every good aim, our refuge, three-eyed Gauri, Narayani, I bow to you",
+ "badge": "DEVI MANTRA • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "sarvamangala_1.jpg",
+  "sarvamangala_2.jpg",
+  "sarvamangala_3.jpg",
+  "sarvamangala_4.jpg",
+  "sarvamangala_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Sarva_Mangala_Mangalye_1008_Times",
+ "outro_title": "Narayani Namostu Te",
+ "short_image": "sarvamangala_1s.jpg",
+ "short_focus": 0.5,
+ "thumb_shift": 60,
+ "thumb_dev": "सर्वमङ्गलमाङ्गल्ये",
+ "work_dir": "C:/PM_work/40_Sarva_Mangala_1008",
+ "benefits": [
+  "Family happiness",
+  "A good beginning",
+  "Protection at home",
+  "Good fortune"
+ ],
+ "thumb_benefits": [
+  "FAMILY",
+  "FORTUNE",
+  "PEACE"
+ ],
+ "story": [
+  {
+   "head": "The gods say thank you",
+   "text": "When the demon king Shumbha fell, the gods led by Agni gathered around the Devi and sang this praise. It is called the Narayani Stuti."
+  },
+  {
+   "head": "The good inside every good",
+   "text": "Mangala is what is auspicious. Mangalye is the one who makes it so. She is the blessing hidden inside every blessing."
+  },
+  {
+   "head": "Three names, one mother",
+   "text": "Tryambake is the three-eyed one, Gauri is the bright one, and Narayani is the power of Narayana. One verse calls her by all three."
+  },
+  {
+   "head": "Heard at every happy hour",
+   "text": "Families sing this verse at weddings, at the end of a puja and through the nine nights of Navaratri."
+  },
+  {
+   "head": "On a Friday evening",
+   "text": "Light one lamp, sit together at home, and let the verse go round. Even one mala together is enough."
+  }
+ ],
+ "short_story": "The verse sung at every wedding|Do you know what it means?",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 11.13,
+ "manual_takes": [
+  [
+   10.77,
+   22.1
+  ],
+  [
+   22.14,
+   33.34
+  ],
+  [
+   89.11,
+   100.03
+  ],
+  [
+   33.38,
+   44.46
+  ]
+ ],
+ "pan": [
+  [
+   0,
+   130
+  ],
+  [
+   130,
+   0
+  ],
+  [
+   0,
+   130
+  ],
+  [
+   240,
+   150
+  ],
+  [
+   130,
+   240
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}
