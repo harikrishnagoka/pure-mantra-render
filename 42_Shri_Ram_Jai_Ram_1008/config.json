@@ -1,0 +1,109 @@
+{
+ "count": 1008,
+ "takes": 4,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "श्री राम जय राम जय जय राम",
+ "mantra_te": "శ్రీ రామ జయ రామ జయ జయ రామ",
+ "mantra_tr": "Shri Ram Jai Ram Jai Jai Ram",
+ "title_tr": "Shri Ram Jai Ram Jai Jai Ram",
+ "meaning": "Glory to Lord Rama, victory to Rama, victory again and again to Rama",
+ "badge": "RAM NAAM JAAP • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "shriram_1.jpg",
+  "shriram_2.jpg",
+  "shriram_3.jpg",
+  "shriram_4.jpg",
+  "shriram_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Shri_Ram_Jai_Ram_Jai_Jai_Ram_1008_Times",
+ "outro_title": "Jai Siya Ram",
+ "short_image": "shriram_1s.jpg",
+ "short_focus": 0.5,
+ "thumb_shift": 60,
+ "thumb_dev": "श्री राम जय राम",
+ "work_dir": "C:/PM_work/42_Shri_Ram_Jai_Ram_1008",
+ "benefits": [
+  "Peace of mind",
+  "Courage & patience",
+  "A calm home",
+  "Steady devotion"
+ ],
+ "thumb_benefits": [
+  "PEACE",
+  "COURAGE",
+  "DEVOTION"
+ ],
+ "story": [
+  {
+   "head": "Thirteen syllables",
+   "text": "Shri Rama jaya Rama jaya jaya Rama has thirteen syllables in Sanskrit, so it is called the Trayodashakshari, the thirteen-lettered mantra."
+  },
+  {
+   "head": "The saint by the river",
+   "text": "Tradition says Samarth Ramdas repeated this chant for years at Takli near Nashik, standing in the river at dawn."
+  },
+  {
+   "head": "Stones with a name",
+   "text": "A much-loved folk telling says the stones of the bridge to Lanka stayed afloat because the name of Rama was written on them."
+  },
+  {
+   "head": "Where Rama is sung",
+   "text": "An old verse says that wherever the Lord's praise is sung, Hanuman stands there with folded hands and tears of joy."
+  },
+  {
+   "head": "One name, one breath",
+   "text": "There is no difficult rule for this chant. Say it while walking, cooking or falling asleep, one name to one breath."
+  }
+ ],
+ "short_story": "13 syllables|that a saint repeated for years",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 6.68,
+ "manual_takes": [
+  [
+   12.5,
+   19.28
+  ],
+  [
+   19.32,
+   26.08
+  ],
+  [
+   26.12,
+   32.75
+  ],
+  [
+   45.91,
+   52.46
+  ]
+ ],
+ "pan": [
+  [
+   240,
+   130
+  ],
+  [
+   130,
+   0
+  ],
+  [
+   0,
+   130
+  ],
+  [
+   130,
+   0
+  ],
+  [
+   150,
+   240
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}
