@@ -1,0 +1,109 @@
+{
+ "count": 1008,
+ "takes": 4,
+ "gap_sec": 0.0,
+ "bed_db": -26,
+ "mantra_dev": "राधे राधे जय श्री राधे",
+ "mantra_te": "రాధే రాధే జయ శ్రీ రాధే",
+ "mantra_tr": "Radhe Radhe Jai Shri Radhe",
+ "title_tr": "Radhe Radhe Jai Shri Radhe",
+ "meaning": "O Radha, O Radha, glory to Sri Radha, beloved of Krishna",
+ "badge": "RADHA NAAM JAAP • 1008 TIMES",
+ "images_dir": "images",
+ "images": [
+  "radhe_2.jpg",
+  "radhe_3.jpg",
+  "radhe_1.jpg",
+  "radhe_4.jpg",
+  "radhe_5.jpg"
+ ],
+ "fonts_dir": "../mantra108/fonts",
+ "playlist": "Mantra 108 Times | Japa with Counter",
+ "out_name": "Radhe_Radhe_Jai_Shri_Radhe_1008_Times",
+ "outro_title": "Jai Shri Radhe",
+ "short_image": "radhe_1s.jpg",
+ "short_focus": 0.5,
+ "thumb_shift": 60,
+ "thumb_dev": "राधे राधे जय श्री राधे",
+ "work_dir": "C:/PM_work/46_Radhe_Radhe_1008",
+ "benefits": [
+  "Love & kindness",
+  "Peace of mind",
+  "Sweetness at home",
+  "Devotion"
+ ],
+ "thumb_benefits": [
+  "LOVE",
+  "PEACE",
+  "DEVOTION"
+ ],
+ "story": [
+  {
+   "head": "Hello, in Vrindavan",
+   "text": "In the lanes of Vrindavan and Barsana people do not say hello. They fold their hands and say Radhe Radhe."
+  },
+  {
+   "head": "The village on the hill",
+   "text": "Tradition holds Barsana to be Radha's home. Her temple stands on a hill above the village, and pilgrims climb the steps singing her name."
+  },
+  {
+   "head": "A poem of longing",
+   "text": "In the twelfth century the poet Jayadeva wrote the Gita Govinda, a Sanskrit song of the love between Radha and Krishna."
+  },
+  {
+   "head": "Her name comes first",
+   "text": "Radha Krishna, Radhe Shyam: devotees place her name before his. In Braj they say, call Radha, and Krishna turns to listen."
+  },
+  {
+   "head": "A soft way to pray",
+   "text": "This chant asks for nothing. Let it play in the house on a Friday, and answer one harsh word today with a gentle one."
+  }
+ ],
+ "short_story": "In Vrindavan, nobody says hello|They say this",
+ "vocal_stem": "audio/gemini_song.m4a",
+ "flow_full_mix": "audio/gemini_song.m4a",
+ "line_sec": 4.98,
+ "manual_takes": [
+  [
+   20.2,
+   25.18
+  ],
+  [
+   25.21,
+   30.2
+  ],
+  [
+   50.21,
+   55.15
+  ],
+  [
+   55.19,
+   60.2
+  ]
+ ],
+ "pan": [
+  [
+   130,
+   0
+  ],
+  [
+   0,
+   130
+  ],
+  [
+   80,
+   200
+  ],
+  [
+   130,
+   0
+  ],
+  [
+   0,
+   130
+  ]
+ ],
+ "bed_stems": [
+  "audio/gemini_bed.wav"
+ ]
+}
