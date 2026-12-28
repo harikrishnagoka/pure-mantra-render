@@ -16,8 +16,9 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libraqm0 && python3 -m pip install --quiet numpy pillow
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libraqm0 fonts-teluguvijayam && python3 -m pip install --quiet numpy pillow
       - run: cp mantra108/fonts/NotoSansTelugu.ttf "$VIDEO/" && cd "$VIDEO" && python3 -c "from PIL import features; assert features.check('raqm')" && python3 render.py
       - run: |
           gh release view "render-$VIDEO" >/dev/null 2>&1 || gh release create "render-$VIDEO" --title "render-$VIDEO" --notes "Affirmation render"
-          gh release upload "render-$VIDEO" "$VIDEO/renders/affirmation.mp4" --clobber
+          ffmpeg -y -v error -i "$VIDEO/renders/affirmation.mp4" -vf scale=1280:720 -c:v libx264 -crf 28 -c:a aac -b:a 128k "$VIDEO/renders/phone.mp4"
+          gh release upload "render-$VIDEO" "$VIDEO/renders/affirmation.mp4" "$VIDEO/renders/phone.mp4" --clobber
