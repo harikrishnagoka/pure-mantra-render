@@ -20,5 +20,5 @@ jobs:
       - run: cp mantra108/fonts/NotoSansTelugu.ttf "$VIDEO/" && cd "$VIDEO" && python3 -c "from PIL import features; assert features.check('raqm')" && python3 render.py
       - run: |
           gh release view "render-$VIDEO" >/dev/null 2>&1 || gh release create "render-$VIDEO" --title "render-$VIDEO" --notes "Affirmation render"
-          ffmpeg -y -v error -i "$VIDEO/renders/affirmation.mp4" -vf scale=1280:720 -c:v libx264 -crf 28 -c:a aac -b:a 128k "$VIDEO/renders/phone.mp4"
-          gh release upload "render-$VIDEO" "$VIDEO/renders/affirmation.mp4" "$VIDEO/renders/phone.mp4" --clobber
+          ffmpeg -y -v error -i "$VIDEO/renders/affirmation.mp4" -vf scale=854:480 -c:v libx264 -crf 32 -c:a aac -b:a 80k "$VIDEO/renders/phone.mp4"
+          gh release upload "render-$VIDEO" "$VIDEO/renders/affirmation.mp4" "$VIDEO/renders/phone.mp4" $(ls $VIDEO/renders/timeline.json 2>/dev/null) --clobber
