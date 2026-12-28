@@ -1,0 +1,23 @@
+name: Render affirmation video
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Folder, e.g. affirm_vsn_001"
+        required: true
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    env:
+      VIDEO: ${{ inputs.video }}
+      PYTHONIOENCODING: utf-8
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libraqm0 && python3 -m pip install --quiet numpy pillow
+      - run: cp mantra108/fonts/NotoSansTelugu.ttf "$VIDEO/" && cd "$VIDEO" && python3 -c "from PIL import features; assert features.check('raqm')" && python3 render.py
+      - run: |
+          gh release view "render-$VIDEO" >/dev/null 2>&1 || gh release create "render-$VIDEO" --title "render-$VIDEO" --notes "Affirmation render"
+          gh release upload "render-$VIDEO" "$VIDEO/renders/affirmation.mp4" --clobber
